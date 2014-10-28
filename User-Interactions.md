@@ -5,7 +5,8 @@
 
 You know, `alert`, `prompt` and `confirm` is missing. We can reimplement it in JavaScript for Automation!
 
-### alert
+alert
+-----
 
 __AppleScript Equivalent:__ [display alert]() "wow"
 
@@ -33,7 +34,8 @@ function alert(text, informationalText) {
 ```
 
 
-### prompt
+prompt
+------
 
 __AppleScript Equivalent:__ [display dialog]() "What is your name?" default answer ""
 
@@ -57,7 +59,8 @@ function prompt(text, defaultAnswer) {
 ```
 
 
-### confirm
+confirm
+-------
 
 __AppleScript Equivalent:__ [display dialog]() "How old are you?"
 
@@ -80,8 +83,9 @@ function confirm(text, defaultAnswer) {
 }
 ```
 
-### Choose from list
 
+Choose from list
+----------------
 
 __AppleScript Equivalent:__ [choose from list][] { "red", "green", "blue" }
 
@@ -91,7 +95,7 @@ app.chooseFromList(['red', 'green', 'blue'])
 // OR => false
 ```
 
-#### With Prompt
+### With Prompt
 
 __AppleScript Equivalent:__ [choose from list][] { "red", "green", "blue" } with prompt "What is your favorite color?"
 
@@ -100,7 +104,7 @@ app.chooseFromList(['red', 'green', 'blue'], { withPrompt: 'What is your favorit
 ```
 
 
-#### Multiple Selections
+### Multiple Selections
 
 __AppleScript Equivalent:__ [choose from list][] { "red", "green", "blue" } with prompt "What is your favorite color?" with multiple selections allowed
 
@@ -110,7 +114,8 @@ app.chooseFromList(['red', 'green', 'blue'],
     multipleSelectionsAllowed: true })
 ```
 
-### Displaying Notifications
+Displaying Notifications
+------------------------
 
 Use the [display notification][] command.
 
