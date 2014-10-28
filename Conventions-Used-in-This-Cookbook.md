@@ -3,7 +3,7 @@ AppleScript Equivalent
 
 In some basic examples, an AppleScript equivalent is provided to help you see how you can translate AppleScript code into JavaScript. AppleScript will be typeset in a blockquote, with the command name linked to the corresponding documentation, where available. For example:
 
-> _AppleScript:_<br>[__set volume__](https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW44) output volume 100
+> _AppleScript Equivalent:_<br>[__set volume__](https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW44) output volume 100
 
 
 Code Examples
