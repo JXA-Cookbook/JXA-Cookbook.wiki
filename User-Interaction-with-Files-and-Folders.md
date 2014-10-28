@@ -1,3 +1,8 @@
+[choose file]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW4
+[choose file name]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW5
+[choose folder]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW6
+
+
 Path Objects
 ----------------
 
@@ -6,8 +11,6 @@ Many methods here returns a `Path` object. To convert Path object into string, [
 
 Open File Dialog
 ----------------
-
-[choose file]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW4
 
 Using the [choose file][] command.
 
@@ -30,8 +33,6 @@ __Note:__ Refer to [UTI Reference](https://developer.apple.com/library/mac/docum
 Save File Dialog
 ----------------
 
-[choose file name]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW5
-
 Use [choose file name][] command.
 
 ```javascript
@@ -42,8 +43,6 @@ Use [choose file name][] command.
 
 Choose Folder
 -------------
-
-[choose folder]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW6
 
 Use the [choose folder][] command.
 
