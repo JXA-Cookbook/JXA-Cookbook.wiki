@@ -1,6 +1,4 @@
-__[[Back to Home|Home]]__
-
-<span data-toc-begin></span>
+__[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
 
  * [[Setting Up|Setting-Up]]
  * [[Getting the Application Instance|Getting-the-Application-Instance]]
