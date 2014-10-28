@@ -1,0 +1,29 @@
+
+AppleScript Equivalent
+----------------------
+
+In some basic examples, an AppleScript equivalent is provided to help you see how you can translate AppleScript code into JavaScript. AppleScript will be typeset in a blockquote, with the command name linked to the corresponding documentation, where available. For example:
+
+AppleScript: [__set volume__](https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW44) output volume 100
+
+
+Code Examples
+-------------
+
+Most code examples can be experimented in the Script Editor or the REPL. They take this form:
+
+```javascript
+Application('iTunes').currentTrack.name()    // <- code
+//    => "What He Said (DJ Jireh Remix)"     // <- example result
+// OR !! Error message                       // <- example error
+```
+
+Coding Style
+------------
+
+To ensure consistency throughout this cookbook, this cookbook follows [npm's coding style](https://www.npmjs.org/doc/coding-style.html), with these differences:
+
+- Commas come last instead of first
+- Use one variable per `var` declaration.
+- No space before declaring an anonymous function (e.g. `function() {`).
+
