@@ -1,0 +1,53 @@
+Play, Pause and Stop
+--------------------
+
+__AppleScript Equivalent:__ tell application "iTunes" to play
+
+```javascript
+Application('iTunes').play()
+Application('iTunes').pause()
+Application('iTunes').stop()
+```
+
+
+Getting the Player Position
+-------------------------
+
+```javascript
+Application('iTunes').playerPosition()
+//    => 12.345678993460083 (seconds)
+```
+
+
+Getting the Current Track: An Example of Specifier vs Property Access
+---------------------------------------------------------------------
+
+__First example:__
+
+```javascript
+var track = Application('iTunes').currentTrack
+//    => Application("iTunes").currentTrack
+
+track.name()
+track.artist()
+track.album()
+track.duration()
+```
+
+__Second example:__
+
+```javascript
+var track = Application('iTunes').currentTrack()
+//    => Application("iTunes").sources.byId(73).userPlaylists.byId(2090).fileTracks.byId(2093)
+
+track.name()
+track.artist()
+track.album()
+track.duration()
+```
+
+Note the `()` after `currentTrack`. Both examples work. What is the difference (in behavior) between these two examples?
+
+The first example stores an __object specifier__ for current track in the variable; it's like a symbolic reference that points to the playing song. That means `track.name()` will always return the name of the playing song.
+
+The second example actually accesses the property, so you get the actual track object back. Even if you change the song, the `track` variable still points to the song played when you called `.currentTrack()`.
