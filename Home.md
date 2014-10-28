@@ -15,9 +15,8 @@ To ensure consistency throughout this cookbook, this cookbook follows [npm's cod
 Tables of Contents
 ------------------
 
-* [[Setting Up]] <span data-toc-begin="Setting-Up"></span><span data-toc-end=""></span>
-* [[Important: Getting the Application Instance|Getting the Application Instance]] <span data-toc-begin="Getting-the-Application-Instance"></
-span><span data-toc-end></span>
+* [[Setting Up]] <span data-toc-begin="Setting-Up"></span><span data-toc-end></span>
+* [[Important: Getting the Application Instance|Getting the Application Instance]] <span data-toc-begin="Getting-the-Application-Instance"></span><span data-toc-end></span>
 * [[User Interactions]] <span data-toc-begin="User-Interactions"></span><span data-toc-end></span>
 * [[User Interaction with Files and Folders]] <span data-toc-begin="User-Interaction-with-Files-and-Folders"></span><span data-toc-end></span
 >
