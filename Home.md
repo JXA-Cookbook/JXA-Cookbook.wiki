@@ -10,20 +10,10 @@ For many tasks in scripting, there's a lot to figure out, and many different doc
 So I created this JavaScript for Automation cookbook that features a lot of examples.
 Where it makes sense, I try to link to the official documentation as much as possible so you can dive deeper.
 
-
-Conventions Used in This Cookbook
----------------------------------
-
-To ensure consistency throughout this cookbook, this cookbook follows [npm's coding style](https://www.npmjs.org/doc/coding-style.html), with these differences:
-
-- Commas come last instead of first
-- Use one variable per `var` declaration.
-- No space before declaring an anonymous function (e.g. `function() {`).
-
-
 Table of Contents
 ------------------
 
+* [[Conventions Used in This Cookbook]]
 * [[Setting Up]] <span data-toc-begin="Setting-Up"></span>
     * [[The Easiest Way|Setting-Up#the-easiest-way]]
     * [[Running the REPL (read-eval-print-loop)|Setting-Up#running-the-repl-read-eval-print-loop]]
