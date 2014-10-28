@@ -1,6 +1,6 @@
 __[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
 
- * [[Setting Up|Setting-Up]]
+ * [[Conventions Used in This Cookbook|Conventions-Used-in-This-Cookbook]]
  * [[Getting the Application Instance|Getting-the-Application-Instance]]
  * [[User Interactions|User-Interactions]]
  * [[User Interaction with Files and Folders|User-Interaction-with-Files-and-Folders]]

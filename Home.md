@@ -14,10 +14,9 @@ Table of Contents
 ------------------
 
 * [[Conventions Used in This Cookbook]] <span data-toc-begin="Conventions-Used-in-This-Cookbook"></span>
-* [[Setting Up]] <span data-toc-begin="Setting-Up"></span>
-    * [[The Easiest Way|Setting-Up#the-easiest-way]]
-    * [[Running the REPL (read-eval-print-loop)|Setting-Up#running-the-repl-read-eval-print-loop]]
-    * [[Creating a Shebang Script|Setting-Up#creating-a-shebang-script]]<span data-toc-end></span>
+    * [[AppleScript Equivalent|Conventions-Used-in-This-Cookbook#applescript-equivalent]]
+    * [[Code Examples|Conventions-Used-in-This-Cookbook#code-examples]]
+    * [[Coding Style|Conventions-Used-in-This-Cookbook#coding-style]]<span data-toc-end></span>
 * [[Important: Getting the Application Instance|Getting the Application Instance]] <span data-toc-begin="Getting-the-Application-Instance"></span><span data-toc-end></span>
 * [[User Interactions]] <span data-toc-begin="User-Interactions"></span>
     * [[alert|User-Interactions#alert]]
