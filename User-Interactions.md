@@ -8,7 +8,7 @@ You know, `alert`, `prompt` and `confirm` is missing. We can reimplement it in J
 alert
 -----
 
-__AppleScript Equivalent:__ [display alert]() "wow"
+__AppleScript Equivalent:__ [display alert][] "wow"
 
 ```javascript
 app.displayAlert('wow')
@@ -16,7 +16,7 @@ app.displayAlert('wow')
 ```
 
 
-__AppleScript Equivalent:__ [display alert]() "wow" message "I like JavaScript"
+__AppleScript Equivalent:__ [display alert][] "wow" message "I like JavaScript"
 
 ```javascript
 app.displayAlert('wow', { message: 'I like JavaScript' })
@@ -37,7 +37,7 @@ function alert(text, informationalText) {
 prompt
 ------
 
-__AppleScript Equivalent:__ [display dialog]() "What is your name?" default answer ""
+__AppleScript Equivalent:__ [display dialog][] "What is your name?" default answer ""
 
 ```javascript
 app.displayDialog('What is your name?', { defaultAnswer: "" })
@@ -62,7 +62,7 @@ function prompt(text, defaultAnswer) {
 confirm
 -------
 
-__AppleScript Equivalent:__ [display dialog]() "How old are you?"
+__AppleScript Equivalent:__ [display dialog][] "How old are you?"
 
 ```javascript
 app.displayDialog('How old are you?')
