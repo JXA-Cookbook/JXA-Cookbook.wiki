@@ -1,6 +1,15 @@
 JavaScript for Automation Cookbook
 ==================================
 
+JavaScript for Automation is a new thing in Mac OS X Yosemite.
+It allows you to control applications using JavaScript language. How awesome!
+
+However, [its documentation](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/index.html) covers the basics of using JavaScript to interact with the Open Scripting Architecture.
+For many tasks in scripting, there's a lot to figure out, and many different documentations to refer to.
+
+So I created this JavaScript for Automation cookbook that features a lot of examples.
+Where it makes sense, I try to link to the official documentation as much as possible so you can dive deeper.
+
 
 Conventions Used in This Cookbook
 ---------------------------------
