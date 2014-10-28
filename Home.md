@@ -2,6 +2,16 @@ JavaScript for Automation Cookbook
 ==================================
 
 
+Conventions Used in This Cookbook
+---------------------------------
+
+To ensure consistency throughout this cookbook, this cookbook follows [npm's coding style](https://www.npmjs.org/doc/coding-style.html), with these differences:
+
+- Commas come last instead of first
+- Use one variable per `var` declaration.
+- No space before declaring an anonymous function (e.g. `function() {`).
+
+
 Setting Up
 ----------
 
@@ -67,7 +77,7 @@ app.displayAlert('wow', { message: 'I like JavaScript' })
 // => {"buttonReturned":"OK"}
 ```
 
-#### Shim
+__Shim:__
 
 ```
 function alert(text, informationalText) {
@@ -88,16 +98,41 @@ app.displayDialog('What is your name?', { defaultAnswer: "" })
 // OR !! Error on line 1: Error: User canceled.
 ```
 
-#### Shim
+__Shim:__
 
 ```javascript
 function prompt(text, defaultAnswer) {
   var options = { defaultAnswer: defaultAnswer || '' }
   try {
-    return app.displayDialog('What is your name?', options).textReturned
+    return app.displayDialog(text, options).textReturned
   } catch (e) {
     return null
   }
 }
 ```
+
+
+### confirm
+
+__AppleScript Equivalent:__ [display dialog]() "How old are you?"
+
+```javascript
+app.displayDialog('How old are you?')
+// => {"buttonReturned":"OK"}
+// OR !! Error on line 1: Error: User canceled.
+```
+
+__Shim:__
+
+```javascript
+function confirm(text, defaultAnswer) {
+  try {
+    app.displayDialog(text)
+    return true
+  } catch (e) {
+    return false
+  }
+}
+```
+
 
