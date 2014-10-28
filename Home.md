@@ -12,7 +12,7 @@ To ensure consistency throughout this cookbook, this cookbook follows [npm's cod
 - No space before declaring an anonymous function (e.g. `function() {`).
 
 
-Tables of Contents
+Table of Contents
 ------------------
 
 * [[Setting Up]] <span data-toc-begin="Setting-Up"></span>
