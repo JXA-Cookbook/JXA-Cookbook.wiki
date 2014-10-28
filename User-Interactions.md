@@ -1,0 +1,120 @@
+[display alert]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW11
+[display dialog]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW12
+[choose from list]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW7
+[display notification]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW224
+
+You know, `alert`, `prompt` and `confirm` is missing. We can reimplement it in JavaScript for Automation!
+
+### alert
+
+__AppleScript Equivalent:__ [display alert]() "wow"
+
+```javascript
+app.displayAlert('wow')
+//    => {"buttonReturned":"OK"}
+```
+
+
+__AppleScript Equivalent:__ [display alert]() "wow" message "I like JavaScript"
+
+```javascript
+app.displayAlert('wow', { message: 'I like JavaScript' })
+//    => {"buttonReturned":"OK"}
+```
+
+__Shim:__
+
+```
+function alert(text, informationalText) {
+  var options = { }
+  if (informationalText) options.message = informationalText
+  app.displayAlert(text, options)
+}
+```
+
+
+### prompt
+
+__AppleScript Equivalent:__ [display dialog]() "What is your name?" default answer ""
+
+```javascript
+app.displayDialog('What is your name?', { defaultAnswer: "" })
+//    => {"buttonReturned":"OK", "textReturned":"Text you entered"}
+// OR !! Error on line 1: Error: User canceled.
+```
+
+__Shim:__
+
+```javascript
+function prompt(text, defaultAnswer) {
+  var options = { defaultAnswer: defaultAnswer || '' }
+  try {
+    return app.displayDialog(text, options).textReturned
+  } catch (e) {
+    return null
+  }
+}
+```
+
+
+### confirm
+
+__AppleScript Equivalent:__ [display dialog]() "How old are you?"
+
+```javascript
+app.displayDialog('How old are you?')
+//    => {"buttonReturned":"OK"}
+// OR !! Error on line 1: Error: User canceled.
+```
+
+__Shim:__
+
+```javascript
+function confirm(text, defaultAnswer) {
+  try {
+    app.displayDialog(text)
+    return true
+  } catch (e) {
+    return false
+  }
+}
+```
+
+### Choose from list
+
+
+__AppleScript Equivalent:__ [choose from list][] { "red", "green", "blue" }
+
+```javascript
+app.chooseFromList(['red', 'green', 'blue'])
+//    => ["blue"]
+// OR => false
+```
+
+#### With Prompt
+
+__AppleScript Equivalent:__ [choose from list][] { "red", "green", "blue" } with prompt "What is your favorite color?"
+
+```javascript
+app.chooseFromList(['red', 'green', 'blue'], { withPrompt: 'What is your favorite color?' })
+```
+
+
+#### Multiple Selections
+
+__AppleScript Equivalent:__ [choose from list][] { "red", "green", "blue" } with prompt "What is your favorite color?" with multiple selections allowed
+
+```javascript
+app.chooseFromList(['red', 'green', 'blue'],
+  { withPrompt: 'What is your favorite color?',
+    multipleSelectionsAllowed: true })
+```
+
+### Displaying Notifications
+
+Use the [display notification][] command.
+
+```javascript
+app.displayNotification('The file has been converted',
+  { withTitle: 'Success', subtitle: 'Done' })
+```
