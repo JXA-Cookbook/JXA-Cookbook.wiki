@@ -12,6 +12,17 @@ To ensure consistency throughout this cookbook, this cookbook follows [npm's cod
 - No space before declaring an anonymous function (e.g. `function() {`).
 
 
+Tables of Contents
+------------------
+
+* [[Setting Up]]
+* [[User Interactions]]
+* [[Important: Getting the Application Instance|Getting the Application Instance]]
+* [[User Interactions]]
+* [[User Interaction with Files and Folders]]
+* [[Shell Scripting]]
+
+
 Setting Up
 ----------
 
@@ -50,6 +61,8 @@ You should get an application instance and add scripting additions to it. This a
 var app = Application.currentApplication()
 app.includeStandardAdditions = true
 ```
+
+All examples assume that you already have an `app` variable referring to the current application with scripting additions added.
 
 
 User Interactions
