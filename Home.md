@@ -13,7 +13,7 @@ Where it makes sense, I try to link to the official documentation as much as pos
 Table of Contents
 ------------------
 
-* [[Conventions Used in This Cookbook]]
+* [[Conventions Used in This Cookbook]] <span data-toc-begin="Conventions-Used-in-This-Cookbook"></span>
 * [[Setting Up]] <span data-toc-begin="Setting-Up"></span>
     * [[The Easiest Way|Setting-Up#the-easiest-way]]
     * [[Running the REPL (read-eval-print-loop)|Setting-Up#running-the-repl-read-eval-print-loop]]
