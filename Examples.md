@@ -1,5 +1,10 @@
-This page contains links to various JavaScript for Automation examples, so you can learn from them.
+This page contains links to various JavaScript for Automation examples, so you can learn from them. I recommend linking to Gists or GitHub source code pages.
 
+
+iPhoto
+------
+
+* [__Export GPS Coordinates from Album Photos to JSON file__](https://gist.github.com/dtinth/549230a2116fcd53bb33)
 
 
 Miscellaneous
