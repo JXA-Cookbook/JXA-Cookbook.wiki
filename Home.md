@@ -17,6 +17,7 @@ Table of Contents
     * [[AppleScript Equivalent|Conventions-Used-in-This-Cookbook#applescript-equivalent]]
     * [[Code Examples|Conventions-Used-in-This-Cookbook#code-examples]]
     * [[Coding Style|Conventions-Used-in-This-Cookbook#coding-style]]<span data-toc-end></span>
+* [[Setting Up]] <span data-toc-begin="Setting-Up"></span><span data-toc-end></span>
 * __Important:__ [[Getting the Application Instance|Getting the Application Instance]] <span data-toc-begin="Getting-the-Application-Instance"></span><span data-toc-end></span>
 * [[User Interactions]] <span data-toc-begin="User-Interactions"></span>
     * [[alert|User-Interactions#alert]]
