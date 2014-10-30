@@ -73,7 +73,7 @@ app.displayDialog('How old are you?')
 __Shim:__
 
 ```javascript
-function confirm(text, defaultAnswer) {
+function confirm(text) {
   try {
     app.displayDialog(text)
     return true
