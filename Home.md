@@ -29,7 +29,9 @@ Table of Contents
     * [[Open File Dialog|User-Interaction-with-Files-and-Folders#open-file-dialog]]
     * [[Save File Dialog|User-Interaction-with-Files-and-Folders#save-file-dialog]]
     * [[Choose Folder|User-Interaction-with-Files-and-Folders#choose-folder]]<span data-toc-end></span>
-* [[Shell and CLI Interactions]] <span data-toc-begin="Shell-and-CLI-Interactions"></span><span data-toc-end></span>
+* [[Shell and CLI Interactions]] <span data-toc-begin="Shell-and-CLI-Interactions"></span>
+    * [[Running Shell Scripts|Shell-and-CLI-Interactions#running-shell-scripts]]
+    * [[Setting Exit Code|Shell-and-CLI-Interactions#setting-exit-code]]<span data-toc-end></span>
 * [[iTunes]] <span data-toc-begin="iTunes"></span>
     * [[Play, Pause and Stop|iTunes#play-pause-and-stop]]
     * [[Getting the Player Position|iTunes#getting-the-player-position]]

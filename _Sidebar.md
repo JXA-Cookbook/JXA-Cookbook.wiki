@@ -4,7 +4,7 @@ __[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
  * [[Getting the Application Instance|Getting-the-Application-Instance]]
  * [[User Interactions|User-Interactions]]
  * [[User Interaction with Files and Folders|User-Interaction-with-Files-and-Folders]]
- * [[Shell Scripting|Shell-Scripting]]
+ * [[Shell and CLI Interactions|Shell-and-CLI-Interactions]]
  * [[iTunes|iTunes]]
  * [[Examples|Examples]]<span data-toc-end></span>
 
