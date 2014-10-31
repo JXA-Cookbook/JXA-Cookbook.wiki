@@ -17,7 +17,7 @@ Table of Contents
     * [[AppleScript Equivalent|Conventions-Used-in-This-Cookbook#applescript-equivalent]]
     * [[Code Examples|Conventions-Used-in-This-Cookbook#code-examples]]
     * [[Coding Style|Conventions-Used-in-This-Cookbook#coding-style]]<span data-toc-end></span>
-* [[Setting Up]] <span data-toc-begin="Setting-Up"></span>
+* [[Using JavaScript for Automation]] <span data-toc-begin="Using-JavaScript-for-Automation"></span>
     * [[The Easiest Way|Setting-Up#the-easiest-way]]
     * [[Running the REPL (read-eval-print-loop)|Setting-Up#running-the-repl-read-eval-print-loop]]
     * [[Creating a Shebang Script|Setting-Up#creating-a-shebang-script]]<span data-toc-end></span>
