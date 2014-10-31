@@ -30,6 +30,8 @@ function run(argv) {
 Creating a Mac OS X Service
 ---------------------------
 
+Services are handy utilities Automator workflows in Mac OS X. When you create a service, it will show in the "Services" menu in the menu bar. You can, for instance, create a service that [renames files in batch using arbitrary JavaScript code](https://gist.github.com/dtinth/93e230152a771dcb1ec5).
+
 Open __Automator.app__ and create a new "Service". Drag the "Run JavaScript" action, then add your code.
 
 ![](http://i.imgur.com/3HdAbIU.png)
