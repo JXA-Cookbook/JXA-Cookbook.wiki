@@ -1,6 +1,12 @@
 This page contains links to various JavaScript for Automation examples, so you can learn from them. I recommend linking to Gists or GitHub source code pages.
 
 
+Finder
+------
+
+* [__Batch File Rename__](https://gist.github.com/dtinth/93e230152a771dcb1ec5)
+
+
 iPhoto
 ------
 
