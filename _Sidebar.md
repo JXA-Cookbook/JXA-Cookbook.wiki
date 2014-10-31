@@ -1,7 +1,7 @@
 __[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
 
  * [[Conventions Used in This Cookbook|Conventions-Used-in-This-Cookbook]]
- * [[Setting Up|Setting-Up]]
+ * [[Using JavaScript for Automation|Using-JavaScript-for-Automation]]
  * [[Getting the Application Instance|Getting-the-Application-Instance]]
  * [[User Interactions|User-Interactions]]
  * [[User Interaction with Files and Folders|User-Interaction-with-Files-and-Folders]]

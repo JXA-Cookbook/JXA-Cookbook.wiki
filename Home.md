@@ -18,9 +18,10 @@ Table of Contents
     * [[Code Examples|Conventions-Used-in-This-Cookbook#code-examples]]
     * [[Coding Style|Conventions-Used-in-This-Cookbook#coding-style]]<span data-toc-end></span>
 * [[Using JavaScript for Automation]] <span data-toc-begin="Using-JavaScript-for-Automation"></span>
-    * [[The Easiest Way|Setting-Up#the-easiest-way]]
-    * [[Running the REPL (read-eval-print-loop)|Setting-Up#running-the-repl-read-eval-print-loop]]
-    * [[Creating a Shebang Script|Setting-Up#creating-a-shebang-script]]<span data-toc-end></span>
+    * [[The Easiest Way|Using-JavaScript-for-Automation#the-easiest-way]]
+    * [[Running the REPL (read-eval-print-loop)|Using-JavaScript-for-Automation#running-the-repl-read-eval-print-loop]]
+    * [[Creating a Shebang Script|Using-JavaScript-for-Automation#creating-a-shebang-script]]
+    * [[Creating a Mac OS X Service|Using-JavaScript-for-Automation#creating-a-mac-os-x-service]]<span data-toc-end></span>
 * __Important:__ [[Getting the Application Instance|Getting the Application Instance]] <span data-toc-begin="Getting-the-Application-Instance"></span><span data-toc-end></span>
 * [[User Interactions]] <span data-toc-begin="User-Interactions"></span>
     * [[alert|User-Interactions#alert]]
@@ -41,5 +42,6 @@ Table of Contents
     * [[Getting the Player Position|iTunes#getting-the-player-position]]
     * [[Getting the Current Track: An Example of Specifier vs Property Access|iTunes#getting-the-current-track-an-example-of-specifier-vs-property-access]]<span data-toc-end></span>
 * [[Examples]] <span data-toc-begin="Examples"></span>
+    * [[Finder|Examples#finder]]
     * [[iPhoto|Examples#iphoto]]
     * [[Miscellaneous|Examples#miscellaneous]]<span data-toc-end></span>
