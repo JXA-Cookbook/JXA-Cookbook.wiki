@@ -21,7 +21,8 @@ Table of Contents
     * [[The Easiest Way|Using-JavaScript-for-Automation#the-easiest-way]]
     * [[Running the REPL (read-eval-print-loop)|Using-JavaScript-for-Automation#running-the-repl-read-eval-print-loop]]
     * [[Creating a Shebang Script|Using-JavaScript-for-Automation#creating-a-shebang-script]]
-    * [[Creating a Mac OS X Service|Using-JavaScript-for-Automation#creating-a-mac-os-x-service]]<span data-toc-end></span>
+    * [[Creating a Mac OS X Service|Using-JavaScript-for-Automation#creating-a-mac-os-x-service]]
+    * [[Invoking JXA from Shell Scripts|Using-JavaScript-for-Automation#invoking-jxa-from-shell-scripts]]<span data-toc-end></span>
 * __Important:__ [[Getting the Application Instance|Getting the Application Instance]] <span data-toc-begin="Getting-the-Application-Instance"></span><span data-toc-end></span>
 * [[User Interactions]] <span data-toc-begin="User-Interactions"></span>
     * [[alert|User-Interactions#alert]]
@@ -37,7 +38,10 @@ Table of Contents
 * [[Shell and CLI Interactions]] <span data-toc-begin="Shell-and-CLI-Interactions"></span>
     * [[Running Shell Scripts|Shell-and-CLI-Interactions#running-shell-scripts]]
     * [[Setting Exit Code|Shell-and-CLI-Interactions#setting-exit-code]]<span data-toc-end></span>
-* [[Strange Recipes]] — various hacks and cool stuff <span data-toc-begin="Strange-Recipes"></span><span data-toc-end></span>
+* [[Strange Recipes]] — various hacks and cool stuff <span data-toc-begin="Strange-Recipes"></span>
+    * [[Suppressing osascript's Last Statement Result|Strange-Recipes#suppressing-osascripts-last-statement-result]]
+    * [[Using CoffeeScript|Strange-Recipes#using-coffeescript]]
+    * [[Using node_modules|Strange-Recipes#using-node_modules]]<span data-toc-end></span>
 * Application-Specific Recipes
   * [[iTunes]] <span data-toc-begin="iTunes"></span>
     * [[Play, Pause and Stop|iTunes#play-pause-and-stop]]
