@@ -16,7 +16,7 @@ osascript -il JavaScript
 
 
 Creating a Shebang Script
------------------------------------
+-------------------------
 
 ```javascript
 #!/usr/bin/env osascript -l JavaScript
@@ -25,3 +25,11 @@ function run(argv) {
   console.log(JSON.stringify(argv))
 }
 ```
+
+
+Creating a Mac OS X Service
+---------------------------
+
+Use Automator.app with "Run JavaScript" action.
+
+__TODO:__ Elaborate.
