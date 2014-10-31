@@ -35,3 +35,15 @@ Services are handy utilities Automator workflows in Mac OS X. When you create a 
 Open __Automator.app__ and create a new "Service". Drag the "Run JavaScript" action, then add your code.
 
 ![](http://i.imgur.com/3HdAbIU.png)
+
+
+Invoking JXA from Shell Scripts
+-------------------------------
+
+Shell scripts and other scripts can run arbitrary JXA code using the `osascript` command line tool.
+
+```bash
+osascript -l JavaScript -e 'Application("iTunes").currentTrack.name()'
+```
+
+The result of the last statement will be printed out, similar to when you call `eval()`.
