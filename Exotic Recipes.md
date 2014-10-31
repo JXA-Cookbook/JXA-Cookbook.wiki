@@ -21,12 +21,13 @@ Using CoffeeScript
 
 ### Example
 
-Here is an example script that renames files — changes `@2x` to `_2x`.
+Here is an example script that renames selected files in Finder — changes `@2x` to `_2x`.
 
 rename.coffee:
 
 ```coffee
-f.name = f.name().replace('@2x', '_2x') for f in Application('Finder').selection()
+for file in Application('Finder').selection()
+  file.name = file.name().replace '@2x', '_2x'
 ```
 
 Running it:
