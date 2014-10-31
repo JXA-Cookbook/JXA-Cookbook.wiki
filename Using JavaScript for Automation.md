@@ -30,6 +30,6 @@ function run(argv) {
 Creating a Mac OS X Service
 ---------------------------
 
-Use Automator.app with "Run JavaScript" action.
+Open __Automator.app__ and create a new "Service". Drag the "Run JavaScript" action, then add your code.
 
-__TODO:__ Elaborate.
+![](http://i.imgur.com/3HdAbIU.png)
