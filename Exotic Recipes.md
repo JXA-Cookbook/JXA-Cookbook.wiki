@@ -86,7 +86,7 @@ Now we can use [coffeeify](https://github.com/substack/coffeeify) to allow brows
 
 ### Let's Do It
 
-Also imagine that [JXA specific modules](https://www.npmjs.org/browse/keyword/JXA) are available on `npm`... You'd be able to `require` a library to use the file system without all the Objective-C complexity... something like
+Also imagine that [JXA specific modules](https://www.npmjs.org/browse/keyword/JXA) are available on `npm`... You'd be able to `require` a library to use the file system without having to deal with all the Objective-C complexities... something like
 
 ```javascript
 require('jxa-fs').writeFileSync('/tmp/hello.txt', 'Hello, world!')
