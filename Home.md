@@ -50,7 +50,8 @@ Table of Contents
 * [[Examples]] <span data-toc-begin="Examples"></span>
     * [[Finder|Examples#finder]]
     * [[iPhoto|Examples#iphoto]]
-    * [[Miscellaneous|Examples#miscellaneous]]<span data-toc-end></span>
+    * [[Miscellaneous|Examples#miscellaneous]]
+    * [[More Examples|Examples#more-examples]]<span data-toc-end></span>
 * [Related Resources](#related-resources)
 
 
