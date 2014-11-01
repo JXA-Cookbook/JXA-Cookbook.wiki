@@ -46,6 +46,7 @@ Table of Contents
     * [[Play, Pause and Stop|iTunes#play-pause-and-stop]]
     * [[Getting the Player Position|iTunes#getting-the-player-position]]
     * [[Getting the Current Track: An Example of Specifier vs Property Access|iTunes#getting-the-current-track-an-example-of-specifier-vs-property-access]]<span data-toc-end></span>
+  * [[System Events]]
 * [[Examples]] <span data-toc-begin="Examples"></span>
     * [[Finder|Examples#finder]]
     * [[iPhoto|Examples#iphoto]]
