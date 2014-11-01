@@ -51,3 +51,10 @@ Table of Contents
     * [[Finder|Examples#finder]]
     * [[iPhoto|Examples#iphoto]]
     * [[Miscellaneous|Examples#miscellaneous]]<span data-toc-end></span>
+* [Related Resources](#related-resources)
+
+
+Related Resources
+-----------------
+
+* [Building OS X Apps with JavaScript](http://tylergaw.com/articles/building-osx-apps-with-js) by [Tyler Gaw](http://tylergaw.com/) &mdash; this tutorial guides you to create a Mac OS X application using the Objective-C bridge.
