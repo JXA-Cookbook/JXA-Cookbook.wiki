@@ -14,6 +14,6 @@ But still, I don't have everything figured out. I am learning, like you. There i
 So, if you have anything to add to make this complete, just hit that edit button. If you are not sure about something, you can [open an issue](https://github.com/dtinth/JXA-Cookbook/issues).
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; —Thai Pangsakulyanont<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2014-11-01
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2014-11-01
 
 [docs]: https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/index.html
