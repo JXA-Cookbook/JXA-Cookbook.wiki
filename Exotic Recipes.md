@@ -36,11 +36,14 @@ Running it:
 coffee -cp rename.coffee | osascript -l JavaScript
 ```
 
+<a name="requiring-other-commonjs-and-nodejs-modules-using-browserify"></a>
 
-Requiring Other CommonJS and Node.js Modules Using Browserify
--------------------------------------------------------------
+Requiring CommonJS and npm Modules Using Browserify
+---------------------------------------------------
 
-Thanks to [browserify](https://github.com/substack/node-browserify), you can bundle Node.js script to run on JXA environment as well. However, some things need to be taken care of:
+Imagine that we can use JavaScript libraries likes Lo-Dash in JavaScript for Automation using a simple `require` call! It's now possible, thanks to [browserify](https://github.com/substack/node-browserify).
+
+Using Browserify, you can bundle a Node.js script with all their dependencies to run on a JXA environment. However, some things need to be taken care of:
 
 - No `global` and `window` variable exist, but the global object can be accessed using `this`. Some node modules checks for `global` and `window` instead of `this`.
 - The resulting "browserified" script returns a function, which will always be printed when execution finishes.
@@ -50,6 +53,8 @@ With that in mind, we can create a command to run a Node.js script like this:
 ```bash
 (echo 'window = this;'; browserify file.js; echo ';ObjC.import("stdlib");$.exit(0)') | osascript -l JavaScript
 ```
+
+One benefit of this approach is that the resulting script is portable, because all dependencies are bundled up inside a single JavaScript file.
 
 
 ### Example
@@ -78,4 +83,14 @@ Now we can use [coffeeify](https://github.com/substack/coffeeify) to allow brows
 (echo 'window = this;'; browserify -t coffeeify largest.coffee; echo ';ObjC.import("stdlib");$.exit(0)') | osascript -l JavaScript
 ```
 
+
+### Let's Do It
+
+Also imagine that [JXA specific modules](https://www.npmjs.org/browse/keyword/JXA) are available on `npm`... You'd be able to `require` a library to use the file system without all the Objective-C complexity... something like
+
+```javascript
+require('jxa-fs').writeFileSync('/tmp/hello.txt', 'Hello, world!')
+```
+
+I've put up a module, [`jxapp`](https://www.npmjs.org/package/jxapp) — which lets you access the [application instance](https://github.com/dtinth/JXA-Cookbook/wiki/Getting-the-Application-Instance) using one line of code, and package up the [alert, confirm, and prompt](https://github.com/dtinth/JXA-Cookbook/wiki/User-Interactions) functions for immediate use — on npm, as an example. Let's use the keyword [__JXA__](https://www.npmjs.org/browse/keyword/JXA) for modules designed to be run on JXA environment.
 
