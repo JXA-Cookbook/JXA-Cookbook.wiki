@@ -8,7 +8,7 @@ It lets you control applications and the operating system using JavaScript langu
 Table of Contents
 ------------------
 
-* [[Foreword]]
+* [[Foreword]] <span data-toc-begin="Foreword"></span><span data-toc-end></span>
 * [[Conventions Used in This Cookbook]] <span data-toc-begin="Conventions-Used-in-This-Cookbook"></span>
     * [[AppleScript Equivalent|Conventions-Used-in-This-Cookbook#applescript-equivalent]]
     * [[Code Examples|Conventions-Used-in-This-Cookbook#code-examples]]
@@ -46,7 +46,7 @@ Table of Contents
     * [[Play, Pause and Stop|iTunes#play-pause-and-stop]]
     * [[Getting the Player Position|iTunes#getting-the-player-position]]
     * [[Getting the Current Track: An Example of Specifier vs Property Access|iTunes#getting-the-current-track-an-example-of-specifier-vs-property-access]]<span data-toc-end></span>
-  * [[System Events]]
+  * [[System Events]] <span data-toc-begin="System-Events"></span><span data-toc-end></span>
 * [[Examples]] <span data-toc-begin="Examples"></span>
     * [[Finder|Examples#finder]]
     * [[iPhoto|Examples#iphoto]]
