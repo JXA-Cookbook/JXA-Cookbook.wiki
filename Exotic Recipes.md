@@ -37,8 +37,8 @@ coffee -cp rename.coffee | osascript -l JavaScript
 ```
 
 
-Using node_modules
-------------------
+Requiring Other CommonJS and Node.js Modules Using Browserify
+-------------------------------------------------------------
 
 Thanks to [browserify](https://github.com/substack/node-browserify), you can bundle Node.js script to run on JXA environment as well. However, some things need to be taken care of:
 
