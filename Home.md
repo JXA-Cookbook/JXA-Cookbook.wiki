@@ -41,7 +41,7 @@ Table of Contents
 * [[Exotic Recipes]] — various hacks and cool stuff <span data-toc-begin="Exotic-Recipes"></span>
     * [[Suppressing osascript's Last Statement Result|Exotic-Recipes#suppressing-osascripts-last-statement-result]]
     * [[Using CoffeeScript|Exotic-Recipes#using-coffeescript]]
-    * [[Using node_modules|Exotic-Recipes#using-node_modules]]<span data-toc-end></span>
+    * [[Requiring Other CommonJS and Node.js Modules Using Browserify|Exotic-Recipes#requiring-other-commonjs-and-nodejs-modules-using-browserify]]<span data-toc-end></span>
 * Application-Specific Recipes
   * [[iTunes]] <span data-toc-begin="iTunes"></span>
     * [[Play, Pause and Stop|iTunes#play-pause-and-stop]]
