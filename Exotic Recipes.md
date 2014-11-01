@@ -92,5 +92,5 @@ Also imagine that [JXA specific modules](https://www.npmjs.org/browse/keyword/JX
 require('jxa-fs').writeFileSync('/tmp/hello.txt', 'Hello, world!')
 ```
 
-I've put up a module, [`jxapp`](https://www.npmjs.org/package/jxapp) — which lets you access the [application instance](https://github.com/dtinth/JXA-Cookbook/wiki/Getting-the-Application-Instance) using one line of code, and package up the [alert, confirm, and prompt](https://github.com/dtinth/JXA-Cookbook/wiki/User-Interactions) functions for immediate use — on npm, as an example. Let's use the keyword [__JXA__](https://www.npmjs.org/browse/keyword/JXA) for modules designed to be run on JXA environment.
+I've put up a module, [`jxapp`](https://www.npmjs.org/package/jxapp) — which lets you access the [application instance](https://github.com/dtinth/JXA-Cookbook/wiki/Getting-the-Application-Instance) using one line of code, and package up the [alert, confirm, and prompt](https://github.com/dtinth/JXA-Cookbook/wiki/User-Interactions) functions for immediate use — on npm, as an example. Let's use the keyword [__jxa__](https://www.npmjs.org/browse/keyword/jxa) for modules designed to be run on JXA environment.
 
