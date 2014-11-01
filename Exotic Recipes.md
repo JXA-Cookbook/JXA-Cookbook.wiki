@@ -65,6 +65,13 @@ largest = max Application('Finder').selection(), (f) -> f.size()
 console.log "Largest file is #{largest.name()}"
 ```
 
+Make sure you installed the required libraries and tools:
+
+```bash
+npm install -g browserify
+npm install coffeeify lodash
+```
+
 Now we can use [coffeeify](https://github.com/substack/coffeeify) to allow browserify to compile CoffeeScript, and pipe the result directly to `osascript`.
 
 ```bash
