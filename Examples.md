@@ -17,3 +17,11 @@ Miscellaneous
 -------------
 
 * [__YosemiteSystemFontPatcher Convenient Script__](https://github.com/dtinth/YosemiteSystemFontPatcher/blob/master/bin/convenient-script) &mdash; A convenient script to help patch Yosemite system font. The original script was written in Python and is a CLI script. This script provides an easy-to-use [step-by-step GUI wizard to drive these command line apps](https://github.com/dtinth/YosemiteSystemFontPatcher/wiki/Step-by-Step-Guide).
+
+
+More Examples
+-------------
+
+This section are for links to sites or repositories with many examples.
+
+* [tylergaw/js-osx-app-examples](https://github.com/tylergaw/js-osx-app-examples) &mdash; Many example OS X applications written in JavaScript.
