@@ -23,7 +23,9 @@ Table of Contents
     * [[Creating a Shebang Script|Using-JavaScript-for-Automation#creating-a-shebang-script]]
     * [[Creating a Mac OS X Service|Using-JavaScript-for-Automation#creating-a-mac-os-x-service]]
     * [[Invoking JXA from Shell Scripts|Using-JavaScript-for-Automation#invoking-jxa-from-shell-scripts]]<span data-toc-end></span>
-* [[ES6 Features in JXA]] <span data-toc-begin="ES6-Features-in-JXA"></span><span data-toc-end></span>
+* [[ES6 Features in JXA]] <span data-toc-begin="ES6-Features-in-JXA"></span>
+    * [[splats|ES6-Features-in-JXA#splats]]
+    * [[Array and Object Destructuring|ES6-Features-in-JXA#array-and-object-destructuring]]<span data-toc-end></span>
 * __Important:__ [[Getting the Application Instance|Getting the Application Instance]] <span data-toc-begin="Getting-the-Application-Instance"></span><span data-toc-end></span>
 * [[User Interactions]] <span data-toc-begin="User-Interactions"></span>
     * [[alert|User-Interactions#alert]]
