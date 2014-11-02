@@ -9,11 +9,20 @@ To actually write a script, I had to figure a lot of things out, search through 
 
 That's why I created this JavaScript for Automation cookbook, featuring a lot of examples, and link to even more examples. Where it makes sense, I try to link to the official documentation as much as possible so you can dive deeper.
 
+
+Contributions Welcome
+---------------------
+
 But still, I don't have everything figured out. I am learning, like you. There is a lot to be discovered in this new JavaScript environment. So, to make it easy to edit and collaborate, I've put the contents on GitHub wiki, which anyone can contribute.
 
-So, if you have anything to add to make this complete, just hit that edit button. If you are not sure about something, you can [open an issue](https://github.com/dtinth/JXA-Cookbook/issues).
+So, if you have anything to add to this cookbook, just hit that edit button.
+If you found any typo, also hit that edit button.
+And if you have trouble understanding some part of the cookbook, you can [open a GitHub issue](https://github.com/dtinth/JXA-Cookbook/issues) on this repository.
+
+So, please enjoy writing JXA! :smiley: 
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; —Thai Pangsakulyanont<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2014-11-01
+
 
 [docs]: https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/index.html
