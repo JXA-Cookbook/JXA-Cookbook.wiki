@@ -1,4 +1,4 @@
-From my experimentation, it turned out that JSX supports __some__ ES6 features!
+From my experimentation, it turned out that JXA supports __some__ ES6 features!
 
 
 splats
