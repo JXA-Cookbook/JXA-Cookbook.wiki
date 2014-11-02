@@ -19,7 +19,7 @@ So, if you have anything to add to this cookbook, just hit that edit button.
 If you found any typo, also hit that edit button.
 And if you have trouble understanding some part of the cookbook, you can [open a GitHub issue](https://github.com/dtinth/JXA-Cookbook/issues) on this repository.
 
-So, please enjoy writing JXA! :smiley: 
+So, please enjoy automating your Mac with JavaScript, and hope you have fun! :smiley: 
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; —Thai Pangsakulyanont<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2014-11-01
