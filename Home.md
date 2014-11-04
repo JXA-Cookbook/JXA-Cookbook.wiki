@@ -8,7 +8,8 @@ It lets you control applications and the operating system using JavaScript langu
 Table of Contents
 ------------------
 
-* [[Foreword]] <span data-toc-begin="Foreword"></span><span data-toc-end></span>
+* [[Foreword]] <span data-toc-begin="Foreword"></span>
+    * [[Contributions Welcome|Foreword#contributions-welcome]]<span data-toc-end></span>
 * [[Conventions Used in This Cookbook]] <span data-toc-begin="Conventions-Used-in-This-Cookbook"></span>
     * [[AppleScript Equivalent|Conventions-Used-in-This-Cookbook#applescript-equivalent]]
     * [[Code Examples|Conventions-Used-in-This-Cookbook#code-examples]]
@@ -52,6 +53,7 @@ Table of Contents
 * [[Examples]] <span data-toc-begin="Examples"></span>
     * [[Finder|Examples#finder]]
     * [[iPhoto|Examples#iphoto]]
+    * [[Keynote|Examples#keynote]]
     * [[Miscellaneous|Examples#miscellaneous]]
     * [[More Examples|Examples#more-examples]]<span data-toc-end></span>
 * [Related Resources](#related-resources)
