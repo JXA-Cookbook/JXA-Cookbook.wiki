@@ -50,6 +50,7 @@ Table of Contents
   * [[System Events]] <span data-toc-begin="System-Events"></span>
     * [[Sending Keystrokes|System-Events#sending-keystrokes]]
     * [[Start the Screen Saver|System-Events#start-the-screen-saver]]<span data-toc-end></span>
+  * [[Safari]] <span data-toc-begin="Safari"></span><span data-toc-end></span>
 * [[Examples]] <span data-toc-begin="Examples"></span>
     * [[Finder|Examples#finder]]
     * [[iPhoto|Examples#iphoto]]
