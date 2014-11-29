@@ -90,9 +90,10 @@ var lines = ObjC.unwrap(data).split('\n') // Note we have to unwrap the NSString
 var line
 for (var i = 0, j = lines.length; i < j; i++) {
     line = lines[i]
-    if /iTunes$/.test(line)
+    if (/iTunes$/.test(line)) {
         iTunesRunning = true
         break
+    }
 }
 ```
 
