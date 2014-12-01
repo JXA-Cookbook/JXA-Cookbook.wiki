@@ -86,11 +86,11 @@ Now we can use [coffeeify](https://github.com/substack/coffeeify) to allow brows
 
 ### Let's Do It
 
-Also imagine that [JXA specific modules](https://www.npmjs.org/browse/keyword/jxa) are available on `npm`... You'd be able to `require` a library to use the file system without having to deal with all the Objective-C complexities... something like
+[npm is a place to host any JavaScript package](http://blog.npmjs.org/post/101775448305/npm-and-front-end-packaging), not just Node packages. Imagine that [JXA-specific modules](https://www.npmjs.org/browse/keyword/jxa) are available on `npm`... You'd be able to `require` a library to use the file system without having to deal with all the Objective-C complexities... something like
 
 ```javascript
 require('jxa-fs').writeFileSync('/tmp/hello.txt', 'Hello, world!')
 ```
 
-I've put up a module, [`jxapp`](https://www.npmjs.org/package/jxapp) — which lets you access the [application instance](https://github.com/dtinth/JXA-Cookbook/wiki/Getting-the-Application-Instance) using one line of code, and package up the [alert, confirm, and prompt](https://github.com/dtinth/JXA-Cookbook/wiki/User-Interactions) functions for immediate use — on npm, as an example. Let's use the keyword [__jxa__](https://www.npmjs.org/browse/keyword/jxa) for modules designed to be run on JXA environment.
+I've put up a module, [`jxapp`](https://www.npmjs.org/package/jxapp) — which lets you access the [application instance](https://github.com/dtinth/JXA-Cookbook/wiki/Getting-the-Application-Instance) using one line of code, and package up the [alert, confirm, and prompt](https://github.com/dtinth/JXA-Cookbook/wiki/User-Interactions) functions for immediate use — on npm, as an example. Let's use the keyword [__jxa__](https://www.npmjs.org/browse/keyword/jxa) for modules designed to be run on the JXA environment.
 
