@@ -63,7 +63,7 @@ it = Application('iTunes');
 it.activate();
 ```
 
-First you need to get the application via the `processes` property. You can use the `byName()` on that collection for convenience.
+You need to get the application via the System Events `processes` property. You can use the `byName()` on that collection for convenience.
 
 ```javascript
 var its = se.processes.byName('iTunes');
