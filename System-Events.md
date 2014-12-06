@@ -35,7 +35,7 @@ __AppleScript Equivalent:__ tell application "System Events" to disconnect servi
 se.connect(se.networkPreferences.services["MyVPN"])
 ```
 
-Clicking menu items
+Menu items
 -------------------
 
 ### Security
