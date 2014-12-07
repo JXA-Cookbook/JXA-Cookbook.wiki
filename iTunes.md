@@ -51,3 +51,24 @@ Note the `()` after `currentTrack`. Both examples work. What is the difference (
 The first example stores an __object specifier__ for current track in the variable; it's like a symbolic reference that points to the playing song. That means `track.name()` will always return the name of the playing song.
 
 The second example actually accesses the property, so you get the actual track object back. Even if you change the song, the `track` variable still points to the song played when you called `.currentTrack()`.
+
+Sync the plugged in device (iPhone/iPod/iPad)
+---------------------------------------------
+Please see [[Security|System-Events#security]] before trying this. There is nothing bad here, but there are extra steps necessary to make this code work. Also, make sure iTunes is running.
+
+```javascript
+var itunes = Application('iTunes')
+itunes.activate()
+
+var se = Application('System Events')
+var proc = se.processes.byName('iTunes')
+var fileMenu = proc.menuBars[0].menuBarItems.byName('File')
+var devicesMenu = fileMenu.menus[0].menuItems.byName('Devices')
+var items = devicesMenu.menus[0].menuItems()
+
+for (var i = 0, j < items.length; i < j; i++) {
+    if (items[i].enabled() && /^Sync /.test(items[i].title())) {
+        items[i].click()
+    }
+}
+```
