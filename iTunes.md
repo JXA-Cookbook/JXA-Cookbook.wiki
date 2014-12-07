@@ -66,6 +66,8 @@ var fileMenu = proc.menuBars[0].menuBarItems.byName('File')
 var devicesMenu = fileMenu.menus[0].menuItems.byName('Devices')
 var items = devicesMenu.menus[0].menuItems()
 
+// The menu item name here is dynamic, so using byName() will not work
+// The menu item will only be enabled if a *single* device is plugged in and it is not busy
 for (var i = 0, j < items.length; i < j; i++) {
     if (items[i].enabled() && /^Sync /.test(items[i].title())) {
         items[i].click()
