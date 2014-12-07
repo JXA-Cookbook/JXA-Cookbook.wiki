@@ -47,7 +47,8 @@ Table of Contents
   * [[iTunes]] <span data-toc-begin="iTunes"></span>
     * [[Play, Pause and Stop|iTunes#play-pause-and-stop]]
     * [[Getting the Player Position|iTunes#getting-the-player-position]]
-    * [[Getting the Current Track: An Example of Specifier vs Property Access|iTunes#getting-the-current-track-an-example-of-specifier-vs-property-access]]<span data-toc-end></span>
+    * [[Getting the Current Track: An Example of Specifier vs Property Access|iTunes#getting-the-current-track-an-example-of-specifier-vs-property-access]]
+    * [[Sync the plugged in device (iPhone/iPod/iPad)|iTunes#sync-the-plugged-in-device-iphoneipodipad]]<span data-toc-end></span>
   * [[System Events]] <span data-toc-begin="System-Events"></span>
     * [[Sending Keystrokes|System-Events#sending-keystrokes]]
     * [[Start the Screen Saver|System-Events#start-the-screen-saver]]
