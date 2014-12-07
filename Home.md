@@ -24,6 +24,7 @@ Table of Contents
     * [[splats|ES6-Features-in-JXA#splats]]
     * [[Array and Object Destructuring|ES6-Features-in-JXA#array-and-object-destructuring]]<span data-toc-end></span>
 * __Important:__ [[Getting the Application Instance|Getting the Application Instance]] <span data-toc-begin="Getting-the-Application-Instance"></span><span data-toc-end></span>
+    * [[Checking that an application is running before using Application()|Getting-the-Application-Instance#checking-that-an-application-is-running-before-using-application]]<span data-toc-end></span>
 * [[User Interactions]] <span data-toc-begin="User-Interactions"></span>
     * [[alert|User-Interactions#alert]]
     * [[prompt|User-Interactions#prompt]]
@@ -49,7 +50,11 @@ Table of Contents
     * [[Getting the Current Track: An Example of Specifier vs Property Access|iTunes#getting-the-current-track-an-example-of-specifier-vs-property-access]]<span data-toc-end></span>
   * [[System Events]] <span data-toc-begin="System-Events"></span>
     * [[Sending Keystrokes|System-Events#sending-keystrokes]]
-    * [[Start the Screen Saver|System-Events#start-the-screen-saver]]<span data-toc-end></span>
+    * [[Start the Screen Saver|System-Events#start-the-screen-saver]]
+    * [[Menu items|System-Events#menu-items]]<span data-toc-begin="Menu items"></span>
+      * [[Security|System-Events#security]]
+      * [[Clicking menu items|System-Events#clicking-menu-items]]<span data-toc-end></span>
+    <span data-toc-end></span>
   * [[Safari]] <span data-toc-begin="Safari"></span><span data-toc-end></span>
 * [[Examples]] <span data-toc-begin="Examples"></span>
     * [[Finder|Examples#finder]]
