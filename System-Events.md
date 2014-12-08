@@ -52,6 +52,8 @@ Note that you also must add any in-between applications, like `tmux` or `screen`
 
 Also back in Settings, be sure to add *Terminal.app* which you can do normally.
 
+![Settings](http://i.imgur.com/O37JG02.png)
+
 ## Clicking menu items
 
 Understand that the top menu can only be grabbed with __System Events__ and you must activate the application for the menu you want before you can click the item. If you are doing GUI interactions, always think of the steps that you would take normally. Additionally, you may want to find the quickest way to do something, such as pressing a keyboard shortcut or clicking a menu item (instead of trying to position the cursor at an offset on the screen and clicking).
