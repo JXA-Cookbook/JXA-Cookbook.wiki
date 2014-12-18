@@ -94,3 +94,35 @@ require('jxa-fs').writeFileSync('/tmp/hello.txt', 'Hello, world!')
 
 I've put up a module, [`jxapp`](https://www.npmjs.org/package/jxapp) — which lets you access the [application instance](https://github.com/dtinth/JXA-Cookbook/wiki/Getting-the-Application-Instance) using one line of code, and package up the [alert, confirm, and prompt](https://github.com/dtinth/JXA-Cookbook/wiki/User-Interactions) functions for immediate use — on npm, as an example. Let's use the keyword [__jxa__](https://www.npmjs.org/browse/keyword/jxa) for modules designed to be run on the JXA environment.
 
+Including other files
+---------------------
+
+The easiest way to do this is to `eval()` read code. I have not tested speed, but I think the easiest way is to use the Objective-C bridge to read the contents of the file in with `NSFileManager`. You can also use other ways to read files in, but how to call `openForAccess` in JXA has not been figured out yet.
+
+```javascript
+ObjC.import('Foundation');
+var fm = $.NSFileManager.defaultManager;
+var contents = fm.contentsAtPath(path.toString()); // NSData
+contents = $.NSString.alloc.initWithDataEncoding(contents, $.NSUTF8StringEncoding);
+
+eval(ObjC.unwrap(contents));
+```
+
+### Emulating npm's `require()`
+
+Use this `require()` function, with this code at the top of your script. Any script that needs the function will need this boiler-plate as well. All this does is set up a local structure similar to what a node module might expect as part of the global namespace, then runs `eval()` with the code read via `NSFileManager` via the Objective-C bridge.
+
+```javascript
+ObjC.import('Foundation');
+var fm = $.NSFileManager.defaultManager;
+var require = function (path) {
+    var contents = fm.contentsAtPath(path.toString()); // NSData
+    contents = $.NSString.alloc.initWithDataEncoding(contents, $.NSUTF8StringEncoding);
+
+    var module = {exports: {}};
+    var exports = module.exports;
+    eval(ObjC.unwrap(contents));
+
+    return module.exports;
+};
+```
