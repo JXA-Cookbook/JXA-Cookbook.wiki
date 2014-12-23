@@ -10,7 +10,7 @@ This is a shell script that can log in or out of a service name. Usage: `./thesc
 ObjC.import('stdlib')
 ObjC.import('Foundation')
 
-var i, len;
+var i, len
 var args = $.NSProcessInfo.processInfo.arguments // NSArray
 var lastArg = ObjC.unwrap(args.lastObject).toLowerCase() // -[args lastObject]
 var serviceName = ObjC.unwrap(args.objectAtIndex(args.count - 2)) // -[args objectAtindex:[args count] - 2]
@@ -21,12 +21,12 @@ if (args.count < 5 || (lastArg !== 'out' && lastArg !== 'in')) {
     $.exit(1)
 }
 
-var app = Application('Messages');
-var service;
+var app = Application('Messages')
+var service
 for (i = 0, len = app.services.length; i < len; i++) {
     if (app.services[i].name() === serviceName) {
-        service = app.services[i];
-        break;
+        service = app.services[i]
+        break
     }
 }
 
