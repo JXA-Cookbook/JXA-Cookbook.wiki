@@ -38,6 +38,8 @@ Table of Contents
     * [[Choose Folder|User-Interaction-with-Files-and-Folders#choose-folder]]<span data-toc-end></span>
 * [[Shell and CLI Interactions]] <span data-toc-begin="Shell-and-CLI-Interactions"></span>
     * [[Running Shell Scripts|Shell-and-CLI-Interactions#running-shell-scripts]]
+    * [[Accessing the Environment|Shell-and-CLI-Interactions#accessing-the-environment]]
+    * [[Arguments|Shell-and-CLI-Interactions#arguments]]
     * [[Setting Exit Code|Shell-and-CLI-Interactions#setting-exit-code]]<span data-toc-end></span>
 * [[Exotic Recipes]] — various hacks and cool stuff <span data-toc-begin="Exotic-Recipes"></span>
     * [[Suppressing osascript's Last Statement Result|Exotic-Recipes#suppressing-osascripts-last-statement-result]]
