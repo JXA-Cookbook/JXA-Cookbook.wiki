@@ -29,7 +29,7 @@ ObjC.import('Foundation')
 var env = $.NSProcessInfo.processInfo.environment // -[[NSProcessInfo processInfo] environment]
 env = ObjC.unwrap(env)
 for (var k in env) {
-    console.log('"' + key + '":' + ObjC.unwrap(env[k]))
+    console.log('"' + key + '": ' + ObjC.unwrap(env[k]))
 }
 ```
 
@@ -46,9 +46,10 @@ var args = $.NSProcessInfo.processInfo.arguments
 var argv = []
 var argc = args.count // -[NSArray count]
 
-for (var i = 0, len = argc; i < len; i++) {
+for (var i = 0; i < argc; i++) {
     argv.push( ObjC.unwrap( args.objectAtIndex(i) ) ) // -[NSArray objectAtIndex:]
 }
+delete args
 ```
 
 Setting Exit Code
