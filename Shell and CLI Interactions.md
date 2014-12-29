@@ -29,7 +29,7 @@ ObjC.import('Foundation')
 var env = $.NSProcessInfo.processInfo.environment // -[[NSProcessInfo processInfo] environment]
 env = ObjC.unwrap(env)
 for (var k in env) {
-    console.log('"' + key + '": ' + ObjC.unwrap(env[k]))
+    console.log('"' + k + '": ' + ObjC.unwrap(env[k]))
 }
 ```
 
