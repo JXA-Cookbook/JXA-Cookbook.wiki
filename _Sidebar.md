@@ -9,7 +9,6 @@ __[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
  * [[User Interaction with Files and Folders|User-Interaction-with-Files-and-Folders]]
  * [[Shell and CLI Interactions|Shell-and-CLI-Interactions]]
  * [[Importing Scripts|Importing-Scripts]]
- * [[Exotic Recipes|Exotic-Recipes]]
  * [[iTunes|iTunes]]
  * [[Messages|Messages]]
  * [[System Events|System-Events]]
