@@ -41,6 +41,7 @@ Table of Contents
     * [[Accessing the Environment|Shell-and-CLI-Interactions#accessing-the-environment]]
     * [[Arguments|Shell-and-CLI-Interactions#arguments]]
     * [[Setting Exit Code|Shell-and-CLI-Interactions#setting-exit-code]]<span data-toc-end></span>
+* [[Importing Scripts]] from Other Files<span data-toc-begin="Importing-Scripts"></span><span data-toc-end></span>
 * [[Exotic Recipes]] — various hacks and cool stuff <span data-toc-begin="Exotic-Recipes"></span>
     * [[Suppressing osascript's Last Statement Result|Exotic-Recipes#suppressing-osascripts-last-statement-result]]
     * [[Using CoffeeScript|Exotic-Recipes#using-coffeescript]]
