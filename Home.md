@@ -17,7 +17,7 @@ Table of Contents
 * [[User Interactions]] <span data-toc-begin="User-Interactions"></span><span data-toc-end></span>
 * [[User Interaction with Files and Folders]] <span data-toc-begin="User-Interaction-with-Files-and-Folders"></span><span data-toc-end></span>
 * [[Shell and CLI Interactions]] <span data-toc-begin="Shell-and-CLI-Interactions"></span><span data-toc-end></span>
-* [[Importing Scripts]] from Other Files<span data-toc-begin="Importing-Scripts"></span><span data-toc-end></span>
+* [[Importing Scripts]] from Other Files<span data-toc-begin="Importing-Scripts"></span><span data-toc-end> </span>
 * [[Exotic Recipes]] — various hacks and cool stuff <span data-toc-begin="Exotic-Recipes"></span><span data-toc-end></span>
 * Application-Specific Recipes
   * [[iTunes]] <span data-toc-begin="iTunes"></span><span data-toc-end></span>
