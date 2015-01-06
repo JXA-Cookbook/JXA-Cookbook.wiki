@@ -44,7 +44,7 @@ Table of Contents
 * [[Importing Scripts]] from Other Files<span data-toc-begin="Importing-Scripts"></span>
     * [[JXA Libraries|Importing-Scripts#jxa-libraries]]
     * [[CommonJS + Browserify|Importing-Scripts#commonjs--browserify]]
-    * [[Executing an Arbitrary JavaScript File|Importing-Scripts#executing-arbitrary-javascript-file]]<span data-toc-end></span>
+    * [[Executing an Arbitrary JavaScript File|Importing-Scripts#executing-an-arbitrary-javascript-file]]<span data-toc-end></span>
 * Application-Specific Recipes
   * [[iTunes]] <span data-toc-begin="iTunes"></span>
     * [[Play, Pause and Stop|iTunes#play-pause-and-stop]]
