@@ -71,7 +71,7 @@ I've put up a module, [`jxapp`](https://www.npmjs.org/package/jxapp) — which l
 
 
 
-Executing Arbitrary JavaScript File
+Executing an Arbitrary JavaScript File
 -----------------------------------
 
 Another way is to read the file and `eval()` the read code. I have not tested speed, but I think the easiest way is to use the Objective-C bridge to read the contents of the file in with `NSFileManager`. You can also use other ways to read files in, but how to call `openForAccess` in JXA has not been figured out yet.
