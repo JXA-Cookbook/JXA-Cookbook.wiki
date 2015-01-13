@@ -23,11 +23,11 @@ var isRunning = false
 var apps = $.NSWorkspace.sharedWorkspace.runningApplications // Note these never take () unless they have arguments
 apps = ObjC.unwrap(apps) // Unwrap the NSArray instance to a normal JS array
 var app, itunes
-for (var i = 0, j = apps.len; i < j; i++) {
+for (var i = 0, j = apps.length; i < j; i++) {
   app = apps[i]
 
   // Another option for comparison is to unwrap app.bundleIdentifier
-  // Objc.unwrap(app.bundleIdentifier) === 'org.whatever.Name'
+  // ObjC.unwrap(app.bundleIdentifier) === 'org.whatever.Name'
 
   // Some applications do not have a bundleIdentifier as an NSString
   if (typeof app.bundleIdentifier.isEqualToString === 'undefined') {
