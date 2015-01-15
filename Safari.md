@@ -14,7 +14,7 @@ function run() {
     var appSafari = Application('Safari'),
         winFront = appSafari.windows[0],
         lstTabs = winFront.tabs,
-        iTab = lstTabs.push(new appSafari.Tab()),
+        iTab = lstTabs.push(new appSafari.Tab())-1,
         oTab = lstTabs[iTab];
     
     return oTab;			
