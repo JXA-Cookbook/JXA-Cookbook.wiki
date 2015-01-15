@@ -5,3 +5,21 @@ Running Arbitrary JavaScript
 var safari = Application('Safari')
 safari.doJavaScript('alert("Hello!")', { in: safari.windows[0].currentTab })
 ```
+
+Creating a new tab in the front window
+--------------------------------------
+
+```javascript
+function run() {
+    var appSafari = Application('Safari'),
+        winFront = appSafari.windows[0],
+        lstTabs = winFront.tabs,
+        iTab = lstTabs.push(new appSafari.Tab()),
+        oTab = lstTabs[iTab];
+    
+    return oTab;			
+}
+
+// Application("Safari").windows.at(0).tabs.at(4)
+```
+
