@@ -47,3 +47,6 @@ function run() {
 	return strJSON;
 }
 ```
+
+For a slightly fully version, which parses _note and any other outline attributes, in addition to 'text', see:
+[Parse OPML in OS X 10.10 JXA using $.NSXMLDocument](https://gist.github.com/RobTrew/885ae95bedf369c613f2)
