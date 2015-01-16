@@ -1,7 +1,7 @@
 Parsing a local OPML file to a JSON outline
 -------------------------------------------
 
-```
+```javascript
 function run() {
 	var app = Application.currentApplication();
 	app.includeStandardAdditions = true;
