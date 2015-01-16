@@ -48,5 +48,5 @@ function run() {
 }
 ```
 
-For a slightly fully version, which parses _note and any other outline attributes, in addition to 'text', see:
+For a slightly fuller version, which parses all OPML outline attributes (not just 'text'), see:
 [Parse OPML in OS X 10.10 JXA using $.NSXMLDocument](https://gist.github.com/RobTrew/885ae95bedf369c613f2)
