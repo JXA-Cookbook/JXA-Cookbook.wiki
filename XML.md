@@ -32,7 +32,7 @@ function run() {
 		for (var i = 0, lng=lst.length; i<lng; i++) {
 			oNode = lst[i];
 			dctNode = {};
-			dctNode.txt = oAttrib = ObjC.unwrap(oNode.attributeForName('text').stringValue);
+			dctNode.txt = ObjC.unwrap(oNode.attributeForName('text').stringValue);
 			lstChiln = ObjC.unwrap(oNode.children);
 			if (lstChiln && lstChiln.length)
 				dctNode.chiln = parseOPML(lstChiln);
