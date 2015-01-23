@@ -20,6 +20,7 @@ we can begin to add some basic features to Script Editor, like:
 - [Indent selected block](https://gist.github.com/RobTrew/5b374bc2ce14863c83dc)
 - [Outdent selected block](https://gist.github.com/RobTrew/5fdf9428be3ff05f14f2)
 - [Wrap selected line(s) in simple timing code](https://gist.github.com/RobTrew/10586ab15dddaca21881)
+- [Beautify code](https://gist.github.com/RobTrew/354163dea706a3090eae)
 
 and also reuse the generic parts of the code in other editors, on OS X and iOS.
 
