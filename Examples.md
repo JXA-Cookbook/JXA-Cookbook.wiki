@@ -19,6 +19,11 @@ Keynote
 * [__Keynote Font Changer__](https://github.com/dtinth/KeynoteFontChanger) &mdash; Change the font of all text in all master slides in Keynote. (Probably the world's first JXA script written in Literate CoffeeScript).
 
 
+Keyboard Maestro variables
+--------------------------
+* [__Finding, creating, reading and updating KM variables from JXA Javascript__](https://gist.github.com/RobTrew/3eb0911dc2c63feb8ae3) 
+
+
 Miscellaneous
 -------------
 
