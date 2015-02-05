@@ -44,9 +44,28 @@ Use [choose file name][] command.
 Choose Folder
 -------------
 
-Use the [choose folder][] command.
+Use the [choose folder][] command
 
 ```javascript
 >> app.chooseFolder()
 //    => Path("/Users/dtinth/Screenshots")
+```
+
+Get a list of files in the folder
+
+```javascript
+function run() {
+
+  var app = Application.currentApplication();
+  
+  app.includeStandardAdditions = true;
+
+  var strPath = app.chooseFolder().toString(),
+    fm = $.NSFileManager.defaultManager,
+    lstFiles = ObjC.unwrap(
+      fm.contentsOfDirectoryAtPathError(strPath, null)
+    );
+
+  return lstFiles;
+}
 ```
