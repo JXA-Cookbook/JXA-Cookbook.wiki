@@ -51,21 +51,52 @@ Use the [choose folder][] command
 //    => Path("/Users/dtinth/Screenshots")
 ```
 
-Get a list of files in the folder
+Get a List of Folder Contents
+-----------------------------
 
-```javascript
-function run() {
+The traditional `"System Events"` approach has the merit of simplicity, but using `$.NSFileManager` gives noticeably faster performance.
 
-  var app = Application.currentApplication();
-  
-  app.includeStandardAdditions = true;
+On my system, starting for comparison with:
 
-  var strPath = app.chooseFolder().toString(),
-    fm = $.NSFileManager.defaultManager,
+```
+var strPath = '/usr';
+var appSys = Application('System Events'),
+lstHarvest = appSys.folders.byName(strPath).diskItems.name();
+```
+
+Testing with a few thousand iterations suggests that we can consistently speed it up by a modest 40% with this slightly baroque approach:
+
+```
+var strPath = '/usr';
+var fm = $.NSFileManager.defaultManager,
+    oURL = $.NSURL.fileURLWithPathIsDirectory(strPath, true),
     lstFiles = ObjC.unwrap(
-      fm.contentsOfDirectoryAtPathError(strPath, null)
-    );
+        fm.contentsOfDirectoryAtURLIncludingPropertiesForKeysOptionsError(
+            oURL, [], 1 << 2, null
+        )
+    ),
+    lstHarvest = [];
 
-  return lstFiles;
-}
+lstFiles.forEach(function (oItem) {
+    lstHarvest.push(
+        ObjC.unwrap(oItem.path)
+    );
+});
+```
+
+and by well over 300% with the rather simpler:
+
+```
+var strPath = '/usr';
+var fm = $.NSFileManager.defaultManager,
+    lstFiles = ObjC.unwrap(
+        fm.contentsOfDirectoryAtPathError(strPath, null)
+    ),
+    lstHarvest = [];
+
+lstFiles.forEach(function (oItem) {
+    lstHarvest.push(
+        ObjC.unwrap(oItem)
+    );
+});
 ```
