@@ -64,7 +64,7 @@ var appSys = Application('System Events'),
 lstHarvest = appSys.folders.byName(strPath).diskItems.name();
 ```
 
-Testing with a few thousand iterations suggests that we can consistently speed it up by a modest 40% with this slightly baroque approach:
+and testing with a few thousand iterations, suggests that we can consistently speed it up by a modest 40% with this slightly baroque approach:
 
 ```
 var strPath = '/usr';
