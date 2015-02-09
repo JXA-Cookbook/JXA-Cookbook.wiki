@@ -1,3 +1,9 @@
+Using NSXML XQuery from JXA
+---------------------------
+
+Simple demo - [querying across a folder-full of OPML files](https://github.com/RobTrew/txtquery-tools/blob/master/Yosemite%20Javascript%20XQuery%20demo/readme.md)
+
+
 Parsing a local OPML file to a JSON outline
 -------------------------------------------
 
