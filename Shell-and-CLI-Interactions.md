@@ -13,6 +13,19 @@ app.doShellScript('false')
 //    !! Error on line 1: Error: The command exited with a non-zero status.
 ```
 
+Or, just use C:
+
+```
+#!/usr/bin/env osascript -l JavaScript
+
+ObjC.import('stdlib')
+
+function run(argv) {
+  status = $.system(argv.join(" "))
+  $.exit(status) // But we still don't ever exit non-zero?
+}
+```
+
 Accessing the environment
 -------------------------
 To read a single variable, use the `getenv()` function from C, For example, to get the application running (sometimes equivalent to `argv[0]`):
