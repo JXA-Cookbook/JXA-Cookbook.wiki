@@ -15,7 +15,7 @@ app.doShellScript('false')
 
 Or, just use C:
 
-```
+```javascript
 #!/usr/bin/env osascript -l JavaScript
 
 ObjC.import('stdlib')
