@@ -1,5 +1,10 @@
 This page contains links to various JavaScript for Automation examples, so you can learn from them. I recommend linking to Gists or GitHub source code pages.
 
+Desktop background, dark mode, and screen inversion toggling 
+-----------------------------------------------------------------
+
+* [__Toggle between day ⇄ night settings__](https://gist.github.com/RobTrew/dcaa2161bfcce5653992)
+
 
 Finder
 ------
