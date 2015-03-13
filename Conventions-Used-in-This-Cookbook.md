@@ -21,9 +21,8 @@ Application('iTunes').currentTrack.name()    // <- code
 Coding Style
 ------------
 
-To ensure consistency throughout this cookbook, this cookbook follows [npm's coding style](https://www.npmjs.org/doc/coding-style.html), with these differences:
+To ensure consistency throughout this cookbook, this cookbook follows [npm's coding style](https://docs.npmjs.com/misc/coding-style), with these differences:
 
 - Commas come last instead of first
 - Use one variable per `var` declaration.
 - No space before declaring an anonymous function (e.g. `function() {`).
-
