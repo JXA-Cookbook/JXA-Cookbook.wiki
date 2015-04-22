@@ -1,10 +1,10 @@
 From my experimentation, it turned out that JXA supports __some__ ES6 features!
 
 
-splats
+Spread operator
 ------
 
-Not sure if this is the right name, but anyway, it allows you to explode array into arguments:
+Allows you to explode array into arguments:
 
 ```javascript
 var array = [1, 2, 3]
