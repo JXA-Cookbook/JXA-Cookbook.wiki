@@ -28,6 +28,10 @@ Keyboard Maestro variables
 --------------------------
 * [__Finding, creating, reading and updating KM variables from JXA Javascript__](https://gist.github.com/RobTrew/3eb0911dc2c63feb8ae3) 
 
+System Settings
+---------------
+* [_Toggling between two sound output devices_]
+(https://gist.github.com/RobTrew/2a57cd45fae7162ddf40)
 
 Miscellaneous
 -------------
