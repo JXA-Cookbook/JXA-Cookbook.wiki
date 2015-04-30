@@ -30,7 +30,7 @@ Keyboard Maestro variables
 
 System Settings
 ---------------
-* [_Toggling between two sound output devices_]
+* [__Toggling between two sound output devices__]
 (https://gist.github.com/RobTrew/2a57cd45fae7162ddf40)
 
 Miscellaneous
