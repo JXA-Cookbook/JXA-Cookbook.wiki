@@ -1,19 +1,37 @@
-[do shell script]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW40
-
 Running Shell Scripts
 ---------------------
 
-Use the [do shell script][] command. As far as I know, you can't directly get the `stderr` or `stdout` when the command returns non-zero status.
+There are two methods by which you can execute shell scripts. The first, more "traditional" method, inherited from AppleScript, is the [do shell script][] command. This method is severely limited. For example:
 
-```javascript
-app.doShellScript('ls')
-//    => "README.md\rbutton.svg"
+  - Only _one_ of `stderr` and `stdout` is readily accessible (depending on if the last command returns 0), and even this is by no means guaranteed.
+    ```
+    app.doShellScript('false')
+    //    !! Error on line 1: Error: The command exited with a non-zero status.
+    
+    app.doShellScript('asdf; true')
+    //  
 
-app.doShellScript('false')
-//    !! Error on line 1: Error: The command exited with a non-zero status.
-```
+    ```
+  - Return values are not preserved (although they sometimes appear in an error message).
+  - Newlines are emitted as `\r`. Apple advises to pipe to `tr`.
 
-Or, just use C:
+  ```javascript
+    app.doShellScript('ls')
+    //    => "README.md\rbutton.svg"
+  ```
+
+Calling C Functions and Handling Arguments
+------------------------------------------
+
+A **much** more powerful method is to utilize the fact that the ObjC bridge can also be used to call C functions. [JXA allows you to import many standard C libraries by header name, and others can be manually mapped](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/index.html#//apple_ref/doc/uid/TP40014508-CH109-SW18).
+
+For example, we can call `system(3)`, and [`exit(3)`](http://linux.die.net/man/3/exit) from `stdlib.h`.
+
+This way, exported variables in the environment correctly propagate through. Both standard out and standard error go where they should, and the script returns the correct return value.
+
+The special function `run`, with a parameter, creates an JavaScript array of the arguments passed to the script/applet.
+
+So, when put together, the following script behaves exactly as if one were to use `sh -c`:
 
 ```javascript
 #!/usr/bin/env osascript -l JavaScript
@@ -21,9 +39,31 @@ Or, just use C:
 ObjC.import('stdlib')
 
 function run(argv) {
+  argc = argv.length // If you want to iterate through each arg.
+
   status = $.system(argv.join(" "))
-  $.exit(status) // But we still don't ever exit non-zero?
+  $.exit(status >> 8)
 }
+
+```
+
+Arguments
+---------
+You can also use `NSProcessInfo` with the `arguments` array:
+
+```javascript
+ObjC.import('Foundation')
+
+var args = $.NSProcessInfo.processInfo.arguments
+
+// Build the normal argv/argc
+var argv = []
+var argc = args.count // -[NSArray count]
+
+for (var i = 0; i < argc; i++) {
+    argv.push( ObjC.unwrap( args.objectAtIndex(i) ) ) // -[NSArray objectAtIndex:]
+}
+delete args
 ```
 
 Accessing the environment
@@ -46,31 +86,14 @@ for (var k in env) {
 }
 ```
 
-Arguments
----------
-Use `NSProcessInfo` with the `arguments` array:
-
-```javascript
-ObjC.import('Foundation')
-
-var args = $.NSProcessInfo.processInfo.arguments
-
-// Build the normal argv/argc
-var argv = []
-var argc = args.count // -[NSArray count]
-
-for (var i = 0; i < argc; i++) {
-    argv.push( ObjC.unwrap( args.objectAtIndex(i) ) ) // -[NSArray objectAtIndex:]
-}
-delete args
-```
-
 Setting Exit Code
 -----------------
 
 In shebang scripts, it is often useful to set exit code to signify success or failure.
 
-[JXA allows you to import some standard C libraries as well](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/index.html#//apple_ref/doc/uid/TP40014508-CH109-SW18). To set the exit status, we can call [exit(3)](http://linux.die.net/man/3/exit) from `stdlib.h`.
+[do shell script]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW40
+
+[special functions]: https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/index.html#//apple_ref/doc/uid/TP40014508-CH109-SW15
 
 ```javascript
 ObjC.import('stdlib')
