@@ -10,6 +10,7 @@ Sending Keystrokes
 ```javascript
 se.keystroke('Hello')
 se.keystroke('a', { using: 'command down' })
+se.keyCode(36); // Press Enter
 ```
 
 Start the Screen Saver
