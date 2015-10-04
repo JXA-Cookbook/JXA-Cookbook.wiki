@@ -1,7 +1,7 @@
 JavaScript for Automation Cookbook
 ==================================
 
-JavaScript for Automation is a new thing in Mac OS X Yosemite.
+JavaScript for Automation is a new thing in OS X Yosemite.
 It lets you control applications and the operating system using JavaScript language.
 
 
