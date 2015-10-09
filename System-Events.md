@@ -9,9 +9,12 @@ Sending Keystrokes
 
 ```javascript
 se.keystroke('Hello')
-se.keystroke('a', { using: 'command down' })
+se.keystroke('a', { using: 'command down' }) // Press Cmd-A
+se.keystroke(' ', { using: [ 'option down', 'command down' ] }) // Press Opt-Cmd-Space
 se.keyCode(36); // Press Enter
 ```
+
+For a list of key codes to use with `.keyCode()`, see [this codemacs.com blog post](http://www.codemacs.com/coding/applescript/applescript-key-codes-reference.8288271.htm), or use the free [`Key Codes` application](https://itunes.apple.com/us/app/key-codes/id414568915?mt=12).
 
 Start the Screen Saver
 ----------------------
