@@ -9,7 +9,7 @@ JXA Libraries
 [JXA comes with Library feature](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/#//apple_ref/doc/uid/TP40014508-CH109-SW14).
 By declaring global functions and saving the file as `<name>.scpt` in `~/Library/Script Libraries/`,
 you can require it calling `Library("<name>")`.
-For a concrete example, please see [the relevant documentation](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/#//apple_ref/doc/uid/TP40014508-CH109-SW14).
+For a concrete example, please see [the relevant documentation](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/Articles/OSX10-10.html#//apple_ref/doc/uid/TP40014508-CH109-SW14).
 
 
 
