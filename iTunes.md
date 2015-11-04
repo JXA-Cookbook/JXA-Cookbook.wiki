@@ -74,3 +74,20 @@ for (var i = 0, j < items.length; i < j; i++) {
     }
 }
 ```
+
+Check for app updates using a button
+------------------------
+```javascript
+var itunes = Application('iTunes')
+itunes.activate()
+
+var se = Application('System Events')
+var proc = se.processes.byName('iTunes')
+
+// Use the windows() properties to get the main window; most apps only have one
+var win = proc.windows[0]
+// Use the .byName() method to get the exact button by text value (this is not compatible with non-English environments)
+var button = win.buttons.byName("Check for Updates")
+// Click the button
+button.click()
+```
