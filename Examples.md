@@ -28,6 +28,10 @@ Keyboard Maestro variables
 --------------------------
 * [__Finding, creating, reading and updating KM variables from JXA Javascript__](https://gist.github.com/RobTrew/3eb0911dc2c63feb8ae3) 
 
+Properties which persist between script runs
+--------------------------
+* [__Using JSON.stringify() and JSON.parse() for persistent state__](https://gist.github.com/RobTrew/6bc1fcc997844faec3cf) 
+
 System Preferences
 ------------------
 * [__Toggling between two sound output devices__]
