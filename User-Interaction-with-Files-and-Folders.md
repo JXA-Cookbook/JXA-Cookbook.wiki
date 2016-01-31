@@ -88,15 +88,9 @@ and by well over 300% with the rather simpler:
 
 ```
 var strPath = '/usr';
-var fm = $.NSFileManager.defaultManager,
-    lstFiles = ObjC.unwrap(
-        fm.contentsOfDirectoryAtPathError(strPath, null)
-    ),
-    lstHarvest = [];
-
-lstFiles.forEach(function (oItem) {
-    lstHarvest.push(
-        ObjC.unwrap(oItem)
-    );
+var fm = $.NSFileManager.defaultManager;
+var contents = fm.contentsOfDirectoryAtPathError(strPath, null);
+var files = ObjC.unwrap(contents).map(function (oItem) {
+  return ObjC.unwrap(oItem);
 });
 ```
