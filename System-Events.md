@@ -108,3 +108,15 @@ for (var item, i = 0, j = items.length; i < j; i++) {
 ```
 
 The major disadvantage to name matching is locale. Nothing here is locale-aware. If you need to support multiple languages, you may want to research into bridging with [`$.NSLocalizedStringFromTableInBundle()`](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Miscellaneous/Foundation_Functions/index.html#//apple_ref/c/macro/NSLocalizedStringFromTableInBundle) or the [`NSLocale`](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSLocale_Class/index.html) API.
+
+### Performing actions
+
+Actions can be performed on UI elements via OS X's [Accessibility API](https://developer.apple.com/library/mac/documentation/Accessibility/Conceptual/AccessibilityMacOSX/).
+
+__AppleScript Equivalent:__ `tell application "System Events" to tell process "Finder" to tell first toolbar of first window to perform action "AXShowMenu"`
+
+The JavaScript version is quite different, requiring the action to be selected first, at which time `perform()` can be called on it.
+
+```javascript
+se.processes.byName('Finder').windows[0].toolbars[0].actions.byName('AXShowMenu').perform();
+```
