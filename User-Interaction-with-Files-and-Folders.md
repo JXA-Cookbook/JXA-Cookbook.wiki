@@ -87,10 +87,21 @@ lstFiles.forEach(function (oItem) {
 and by well over 300% with the rather simpler:
 
 ```
-var strPath = '/usr';
-var fm = $.NSFileManager.defaultManager;
-var contents = fm.contentsOfDirectoryAtPathError(strPath, null);
-var files = ObjC.unwrap(contents).map(function (oItem) {
-  return ObjC.unwrap(oItem);
-});
+(function () {
+
+    // listDirectory :: FilePath -> [FilePath]
+    function listDirectory(strPath) {
+        fm = fm || $.NSFileManager.defaultManager;
+
+        return ObjC.unwrap(
+                fm.contentsOfDirectoryAtPathError($(strPath)
+                    .stringByExpandingTildeInPath, null))
+            .map(ObjC.unwrap);
+    }
+
+    var fm = $.NSFileManager.defaultManager;
+
+    return listDirectory('~/Desktop')
+
+})();
 ```
