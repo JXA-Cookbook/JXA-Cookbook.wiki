@@ -48,3 +48,13 @@ cat
 dog
 #    => 2
 ```
+
+String Interpolation
+--------------------
+
+You can use ES6 string templates in JXA.
+
+```javascript
+var name = "Brandon"
+console.log(`Hi, ${name}!`)
+```
