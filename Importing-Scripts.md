@@ -6,18 +6,15 @@ This page lists various approaches of importing JavaScript code from other files
 JXA Libraries
 -------------
 
-JXA supports loading of '[script libraries](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/#//apple_ref/doc/uid/TP40014508-CH109-SW14)' out of the box.
+JXA supports loading of '[script libraries](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/Articles/OSX10-10.html#//apple_ref/doc/uid/TP40014508-CH109-SW14)' out of the box.
 
 By declaring global functions and saving the file as `<name>.scpt` in an appropriate location,
 you can require it by calling `Library("<name>")` in the script that uses the library functions.
 
 The library script can be in one of the following locations:
 - `~/Library/Script Libraries/`
-- `Contents/Library/Script Libraries/` in an application bundle.
-- A directory  listed in the colon-separated list for the environment variable `OSA_LIBRARY_PATH`.
-
-For a concrete example, please see [the relevant documentation](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/Articles/OSX10-10.html#//apple_ref/doc/uid/TP40014508-CH109-SW14).
-
+- `Contents/Library/Script Libraries/` in an application bundle. (support added in OSX 10.11 'El Capitan')
+- A directory  listed in the colon-separated list for the environment variable `OSA_LIBRARY_PATH`. (support added in OSX 10.11 'El Capitan')
 
 
 CommonJS + Browserify
