@@ -7,6 +7,8 @@ var se = Application('System Events')
 Sending Keystrokes
 ------------------
 
+Before you send the keystroke, you usually need to activate the app in which the keystroke is to be sent to.
+#### Example Keystrokes
 ```javascript
 se.keystroke('Hello')
 se.keystroke('a', { using: 'command down' }) // Press Cmd-A
@@ -14,6 +16,40 @@ se.keystroke(' ', { using: [ 'option down', 'command down' ] }) // Press Opt-Cmd
 se.keyCode(36); // Press Enter
 ```
 
+#### Example of Sending Copy Command
+```javascript
+'use strict';
+
+//--- GET A REF TO CURRENT APP WITH STD ADDITONS ---
+var app = Application.currentApplication()
+app.includeStandardAdditions = true
+
+var seApp = Application('System Events')
+
+//--- Set the Clipboard so we can test for no selection ---
+app.setTheClipboardTo("[NONE]")
+
+//--- Activate the App to COPY the Selection ---
+var safariApp = Application("Safari")
+safariApp.activate()
+delay(0.2)  // adjust the delay as needed
+
+//--- Issue the COPY Command ---
+seApp.keystroke('c', { using: 'command down' }) // Press ⌘C 
+delay(0.2)  // adjust the delay as needed
+
+//--- Get the Text on the Clipboard ---
+var clipStr = app.theClipboard()
+console.log(clipStr)
+
+//--- Display Alert if NO Selection was Made ---
+if (clipStr === "[NONE]") {
+  var msgStr = "NO Selection was made"
+  console.log(msgStr)
+  app.activate()
+  app.displayAlert(msgStr)
+}
+```
 For a list of key codes to use with `.keyCode()`, see [this codemacs.com blog post](http://www.codemacs.com/coding/applescript/applescript-key-codes-reference.8288271.htm), or use the free [`Key Codes` application](https://itunes.apple.com/us/app/key-codes/id414568915?mt=12).
 
 Start the Screen Saver
