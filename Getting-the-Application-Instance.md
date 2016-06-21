@@ -60,7 +60,6 @@ You can also `ps` (which works for all types of processes):
 
 ```javascript
 ObjC.import('Foundation')
-NSUTF8StringEncoding = 4
 
 var pipe = $.NSPipe.pipe
 var file = pipe.fileHandleForReading  // NSFileHandle
@@ -76,7 +75,7 @@ var data = file.readDataToEndOfFile  // NSData
 file.closeFile
 
 // Call -[[NSString alloc] initWithData:encoding:]
-data = $.NSString.alloc.initWithDataEncoding(data, NSUTF8StringEncoding)
+data = $.NSString.alloc.initWithDataEncoding(data, $.NSUTF8StringEncoding)
 var lines = ObjC.unwrap(data).split('\n') // Note we have to unwrap the NSString instance
 var line
 for (var i = 0, j = lines.length; i < j; i++) {
