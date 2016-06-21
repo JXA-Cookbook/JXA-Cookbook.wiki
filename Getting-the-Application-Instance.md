@@ -16,6 +16,7 @@ In some cases, `Application()` will wait forever (probably for the application t
 Since OSX 10.11, this has been simplified by the addition of a boolean `.running()` property to the Application class:
 
 ```javascript
+    // evaluating .running() doesn't launch a non-running application
     if (Application('TaskPaper').running()) {
         
         // ...
