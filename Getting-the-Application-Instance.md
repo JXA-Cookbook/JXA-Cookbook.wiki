@@ -13,7 +13,16 @@ Checking that an application is running before using `Application()`
 
 In some cases, `Application()` will wait forever (probably for the application to start) which effectively blocks your script and you may not want it to sit forever (you may even want to launch the application if it is not running). The most common case of this happening is when the application is not yet launched. And may leave you puzzled as there will be no output (especially if you are connecting via SSH).
 
-There are many ways to do this, but most typical applications (that is, the ones that are in `/Applications`) have a unique bundle identifier. Certainly all the Apple ones do (to get an app's identifier view its `Info.plist` file with `plutil -p`). You can use the Objective-C bridge to verify an application is running before attempting to get its instance by string:
+Since OSX 10.11, this has been simplified by the addition of a boolean `.running()` property to the Application class:
+
+```javascript
+    if (Application('TaskPaper').running()) {
+        
+        // ...
+    }
+```
+
+On systems running OSX 10.10, there are various (less direct) ways to do this. Most typical applications (that is, the ones that are in `/Applications`) have a unique bundle identifier. Certainly all the Apple ones do (to get an app's identifier view its `Info.plist` file with `plutil -p`). You can use the Objective-C bridge to verify an application is running before attempting to get its instance by string:
 
 ```javascript
 // Look for iTunes
