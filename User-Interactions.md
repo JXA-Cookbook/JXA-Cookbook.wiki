@@ -127,3 +127,4 @@ Use the [display notification][] command.
 app.displayNotification('The file has been converted',
   { withTitle: 'Success', subtitle: 'Done' })
 ```
+__Note__: `displayNotation` will return a privilege error unless it is run on `Application.currentApplication()` (and `.includeStandardAdditions` is `true`) 
