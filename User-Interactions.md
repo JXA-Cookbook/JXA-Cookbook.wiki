@@ -99,6 +99,16 @@ app.chooseFromList(['red', 'green', 'blue'])
 // OR => false
 ```
 
+
+Set volume
+----------
+__AppleScript Equivalent:__ [set volume output volume 10]
+
+```javascript
+app.includeStandardAdditions = true
+app.setVolume(null, {outputVolume: 100})
+```
+
 ### With Prompt
 
 __AppleScript Equivalent:__ [choose from list][] { "red", "green", "blue" } with prompt "What is your favorite color?"
