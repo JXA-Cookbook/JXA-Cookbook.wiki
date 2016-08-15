@@ -102,7 +102,7 @@ app.chooseFromList(['red', 'green', 'blue'])
 
 Set volume
 ----------
-__AppleScript Equivalent:__ [set volume output volume 10]
+__AppleScript Equivalent:__ [set volume][] output volume 10
 
 ```javascript
 app.includeStandardAdditions = true
