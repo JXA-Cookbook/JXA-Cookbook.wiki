@@ -99,16 +99,6 @@ app.chooseFromList(['red', 'green', 'blue'])
 // OR => false
 ```
 
-
-Set volume
-----------
-__AppleScript Equivalent:__ [set volume][] output volume 10
-
-```javascript
-app.includeStandardAdditions = true
-app.setVolume(null, {outputVolume: 100})
-```
-
 ### With Prompt
 
 __AppleScript Equivalent:__ [choose from list][] { "red", "green", "blue" } with prompt "What is your favorite color?"
@@ -137,4 +127,13 @@ Use the [display notification][] command.
 app.displayNotification('The file has been converted',
   { withTitle: 'Success', subtitle: 'Done' })
 ```
-__Note__: `displayNotation` will return a privilege error unless it is run on `Application.currentApplication()` (and `.includeStandardAdditions` is `true`) 
+__Note__: `displayNotation` will return a privilege error unless it is run on `Application.currentApplication()` (and `.includeStandardAdditions` is `true`)
+
+Set volume
+----------
+__AppleScript Equivalent:__ `set volume output volume 10`
+
+```javascript
+app.includeStandardAdditions = true
+app.setVolume(null, {outputVolume: 100})
+```
