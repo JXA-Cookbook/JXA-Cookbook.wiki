@@ -107,15 +107,19 @@ eval(contents);
 Use this `require()` function, with this code at the top of your script. Any script that needs the function will need this boiler-plate as well. All this does is set up a local structure similar to what a node module might expect as part of the global namespace, then runs `eval()` with the code read via `NSFileManager` via the Objective-C bridge.
 
 ```javascript
-ObjC.import('Foundation');
-var fm = $.NSFileManager.defaultManager;
 var require = function (path) {
-  var contents = fm.contentsAtPath(path.toString()); // NSData
-  contents = $.NSString.alloc.initWithDataEncoding(contents, $.NSUTF8StringEncoding);
+  if (typeof app === 'undefined') {
+    app = Application.currentApplication();
+    app.includeStandardAdditions = true;
+  }
+
+  var handle = app.openForAccess(path);
+  var contents = app.read(handle);
+  app.closeAccess(path);
 
   var module = {exports: {}};
   var exports = module.exports;
-  eval(ObjC.unwrap(contents));
+  eval(contents);
 
   return module.exports;
 };
