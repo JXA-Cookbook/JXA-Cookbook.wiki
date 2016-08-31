@@ -52,6 +52,12 @@ The first example stores an __object specifier__ for current track in the variab
 
 The second example actually accesses the property, so you get the actual track object back. Even if you change the song, the `track` variable still points to the song played when you called `.currentTrack()`.
 
+Searching for Track in Library
+-------------------------
+```javascript
+iTunes.playlists.whose( { name: "Library" } )[0].whose( { name: { _contains: 'Awesome' } } );
+```
+
 Sync the plugged in device (iPhone/iPod/iPad)
 ---------------------------------------------
 Please see [[Security|System-Events#security]] before trying this. There is nothing bad here, but there are extra steps necessary to make this code work. Also, make sure iTunes is running.
