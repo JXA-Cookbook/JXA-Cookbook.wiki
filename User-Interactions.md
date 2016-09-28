@@ -69,7 +69,7 @@ confirm
 __AppleScript Equivalent:__ [display dialog][] "Delete resource forever?"
 
 ```javascript
-app.displayDialog('How old are you?')
+app.displayDialog('Delete resource forever?')
 //    => {"buttonReturned":"OK"}
 // OR !! Error on line 1: Error: User canceled.
 ```
