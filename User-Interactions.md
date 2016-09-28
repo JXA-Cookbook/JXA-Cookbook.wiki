@@ -66,7 +66,7 @@ function prompt(text, defaultAnswer) {
 confirm
 -------
 
-__AppleScript Equivalent:__ [display dialog][] "How old are you?"
+__AppleScript Equivalent:__ [display dialog][] "Delete resource forever?"
 
 ```javascript
 app.displayDialog('How old are you?')
