@@ -6,7 +6,7 @@
 Path Objects
 ----------------
 
-Many methods here returns a `Path` object. To convert Path object into string, [call the `.toString()` method on it](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/index.html).
+Many methods here return a `Path` object. To convert Path object into string, [call the `.toString()` method on it](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/index.html).
 
 
 Open File Dialog
