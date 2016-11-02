@@ -55,7 +55,7 @@ The second example actually accesses the property, so you get the actual track o
 Searching for Track in Library
 -------------------------
 ```javascript
-iTunes.playlists.whose( { name: "Library" } )[0].whose( { name: { _contains: 'Awesome' } } );
+iTunes.playlists.whose( { name: "Library" } )[0].fileTracks.whose( { name: { _contains: 'Awesome' } } );
 ```
 
 Sync the plugged in device (iPhone/iPod/iPad)
