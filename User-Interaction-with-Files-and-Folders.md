@@ -58,7 +58,7 @@ The traditional `"System Events"` approach has the merit of simplicity, but usin
 
 On my system, starting for comparison with:
 
-```
+```javascript
 var strPath = '/usr';
 var appSys = Application('System Events'),
 lstHarvest = appSys.folders.byName(strPath).diskItems.name();
@@ -66,7 +66,7 @@ lstHarvest = appSys.folders.byName(strPath).diskItems.name();
 
 and testing with a few thousand iterations, suggests that we can consistently speed it up by a modest 40% with this slightly baroque approach:
 
-```
+```javascript
 var strPath = '/usr';
 var fm = $.NSFileManager.defaultManager,
     oURL = $.NSURL.fileURLWithPathIsDirectory(strPath, true),
@@ -86,7 +86,7 @@ lstFiles.forEach(function (oItem) {
 
 and by well over 300% with the rather simpler:
 
-```
+```javascript
 (function () {
 
     // listDirectory :: FilePath -> [FilePath]
