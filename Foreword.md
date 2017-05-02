@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="..">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Conventions-Used-in-This-Cookbook">next →</a>
+</strong></kbd></div>
+
 __Hi, and welcome to JavaScript for Automation Cookbook.__
 
 JavaScript for Automation is a new thing in Mac OS X Yosemite. It allows you to control applications using JavaScript language. How awesome! But there's a problem: since it's very new, there aren't many examples...
@@ -24,5 +30,10 @@ So, please enjoy automating your Mac with JavaScript, and hope you have fun! :sm
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; —Thai Pangsakulyanont<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2014-11-01
 
+<div align=right><kbd><strong>
+    <a href="..">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Conventions-Used-in-This-Cookbook">next →</a>
+</strong></kbd></div>
 
 [docs]: https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/index.html
