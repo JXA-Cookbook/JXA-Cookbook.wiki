@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="User-Interaction-with-Files-and-Folders">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Importing-Scripts">next →</a>
+</strong></kbd></div>
+
 Running Shell Scripts
 ---------------------
 
@@ -99,3 +105,9 @@ In shebang scripts, it is often useful to set exit code to signify success or fa
 ObjC.import('stdlib')
 $.exit(123)
 ```
+
+<div align=right><kbd><strong>
+    <a href="User-Interaction-with-Files-and-Folders">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Importing-Scripts">next →</a>
+</strong></kbd></div>
