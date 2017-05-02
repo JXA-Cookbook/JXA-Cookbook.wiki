@@ -1,3 +1,8 @@
+<div align=right><kbd><strong>
+    <a href="ES6-Features-in-JXA">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="User-Interactions">next →</a>
+</strong></kbd></div><br>
 
 You should get an application instance and add scripting additions to it. This allows you to use [standard AppleScript commands](https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html), such as displaying various kind of dialogs. For more information, read [the official release note](https://developer.apple.com/library/mac/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/index.html#//apple_ref/doc/uid/TP40014508-CH109-SW13).
 
@@ -108,3 +113,9 @@ $.NSWorkspace.sharedWorkspace.launchAppWithBundleIdentifierOptionsAdditionalEven
   null
 )
 ```
+
+<div align=right><kbd><strong>
+    <a href="ES6-Features-in-JXA">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="User-Interactions">next →</a>
+</strong></kbd></div>
