@@ -31,7 +31,7 @@ So, please enjoy automating your Mac with JavaScript, and hope you have fun! :sm
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2014-11-01
 
 <div align=right><kbd><strong>
-    <a href="..">← previous</a>
+    <a href=".">← previous</a>
     · · · · · · · · · · · · · ·
     <a href="Conventions-Used-in-This-Cookbook">next →</a>
 </strong></kbd></div>
