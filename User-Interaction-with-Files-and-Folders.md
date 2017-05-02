@@ -1,5 +1,5 @@
 <div align=right><kbd><strong>
-    <a href="User-Interaction">← previous</a>
+    <a href="User-Interactions">← previous</a>
     · · · · · · · · · · · · · ·
     <a href="Shell-and-CLI-Interactions">next →</a>
 </strong></kbd></div>
@@ -113,7 +113,7 @@ and by well over 300% with the rather simpler:
 ```
 
 <div align=right><kbd><strong>
-    <a href="User-Interaction">← previous</a>
+    <a href="User-Interactions">← previous</a>
     · · · · · · · · · · · · · ·
     <a href="Shell-and-CLI-Interactions">next →</a>
 </strong></kbd></div>
