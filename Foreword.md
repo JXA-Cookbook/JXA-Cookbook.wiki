@@ -1,5 +1,5 @@
 <div align=right><kbd><strong>
-    <a href="..">← previous</a>
+    <a href=".">← previous</a>
     · · · · · · · · · · · · · ·
     <a href="Conventions-Used-in-This-Cookbook">next →</a>
 </strong></kbd></div><br>
