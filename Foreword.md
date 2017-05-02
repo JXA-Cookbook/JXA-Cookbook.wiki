@@ -2,7 +2,7 @@
     <a href="..">← previous</a>
     · · · · · · · · · · · · · ·
     <a href="Conventions-Used-in-This-Cookbook">next →</a>
-</strong></kbd></div>
+</strong></kbd></div><br>
 
 __Hi, and welcome to JavaScript for Automation Cookbook.__
 
