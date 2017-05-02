@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="Foreword">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Using-JavaScript-for-Automation">next →</a>
+</strong></kbd></div>
+
 AppleScript Equivalent
 ----------------------
 
@@ -26,3 +32,9 @@ To ensure consistency throughout this cookbook, this cookbook follows [npm's cod
 - Commas come last instead of first
 - Use one variable per `var` declaration.
 - No space before declaring an anonymous function (e.g. `function() {`).
+
+<div align=right><kbd><strong>
+    <a href="Foreword">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Using-JavaScript-for-Automation">next →</a>
+</strong></kbd></div>
