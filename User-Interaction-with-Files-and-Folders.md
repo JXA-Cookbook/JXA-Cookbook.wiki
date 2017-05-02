@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="User-Interaction">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Shell-and-CLI-Interactions">next →</a>
+</strong></kbd></div>
+
 [choose file]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW4
 [choose file name]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW5
 [choose folder]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW6
@@ -105,3 +111,9 @@ and by well over 300% with the rather simpler:
 
 })();
 ```
+
+<div align=right><kbd><strong>
+    <a href="User-Interaction">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Shell-and-CLI-Interactions">next →</a>
+</strong></kbd></div>
