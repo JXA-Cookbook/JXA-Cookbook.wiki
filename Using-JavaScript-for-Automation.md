@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="Conventions-Used-in-This-Cookbook">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="ES6-Features-in-JXA">next →</a>
+</strong></kbd></div>
+
 The Easiest Way
 ---------------
 
@@ -47,3 +53,9 @@ osascript -l JavaScript -e 'Application("iTunes").currentTrack.name()'
 ```
 
 The result of the last statement will be printed out, similar to when you call `eval()`.
+
+<div align=right><kbd><strong>
+    <a href="Conventions-Used-in-This-Cookbook">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="ES6-Features-in-JXA">next →</a>
+</strong></kbd></div>
