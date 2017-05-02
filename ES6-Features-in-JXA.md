@@ -4,7 +4,7 @@
     <a href="Getting-the-Application-Instance">next →</a>
 </strong></kbd></div><br>
 
-> **Update:** As of macOS Sierra, the JXA JavaScriptCore is that from Safari 10+, which supports *100%* of ES6, according to Kangax's table! Go wild, if your scripts will only ever run on Sierra and above. `(=`
+> **Update:** As of macOS Sierra, the JXA JavaScriptCore is that from Safari ~10.1, which supports not only 100% of ECMAScript 6, according to Kangax's table, but even parts of ES2017 (‘ES7’), [like `async` functions](https://gist.github.com/ELLIOTTCABLE/cb3cd7b4333524c470d9607494cc0903)! Go wild, if your scripts will only ever run on Sierra and above. `(=`
 
 From my experimentation, it turned out that JXA supports __some__ ES6 features!
 
