@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="System-Events">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Script-Editor">next →</a>
+</strong></kbd></div>
+
 Running Arbitrary JavaScript
 ----------------------------
 
@@ -23,3 +29,8 @@ function run() {
 // Application("Safari").windows.at(0).tabs.at(4)
 ```
 
+<div align=right><kbd><strong>
+    <a href="System-Events">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Script-Editor">next →</a>
+</strong></kbd></div>
