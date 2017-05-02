@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="Messages">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Safari">next →</a>
+</strong></kbd></div><br>
+
 The __System Events__ application lets you automate the GUI in any application. You can see some examples in [AppleScript Wikibook](http://en.wikibooks.org/wiki/AppleScript_Programming/System_Events).
 
 ```javascript
@@ -156,3 +162,9 @@ The JavaScript version is quite different, requiring the action to be selected f
 ```javascript
 se.processes.byName('Finder').windows[0].toolbars[0].actions.byName('AXShowMenu').perform();
 ```
+
+<div align=right><kbd><strong>
+    <a href="Messages">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Safari">next →</a>
+</strong></kbd></div>
