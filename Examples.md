@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="XML">← previous</a>
+    · · · · · · · · · ·
+    <a href=".">return to TOC!</a>
+</strong></kbd></div><br>
+
 This page contains links to various JavaScript for Automation examples, so you can learn from them. I recommend linking to Gists or GitHub source code pages.
 
 Desktop background, dark mode, and screen inversion toggling 
@@ -49,3 +55,9 @@ More Examples
 This section are for links to sites or repositories with many examples.
 
 * [tylergaw/js-osx-app-examples](https://github.com/tylergaw/js-osx-app-examples) &mdash; Many example OS X applications written in JavaScript.
+
+<div align=right><kbd><strong>
+    <a href="XML">← previous</a>
+    · · · · · · · · · ·
+    <a href=".">return to TOC!</a>
+</strong></kbd></div>
