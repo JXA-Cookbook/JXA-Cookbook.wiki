@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="Using-JavaScript-for-Automation">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Getting-the-Application-Instance">next →</a>
+</strong></kbd></div>
+
 From my experimentation, it turned out that JXA supports __some__ ES6 features!
 
 Support for javascript language features is dependent on the version of OSX. JXA uses a version of the JavaScriptCore engine that seems to correspond with the version of Safari that is bundled with the OS. So in Yosemite, it's Safari 8. In El Capitan, it's Safari 9. See [kangax's compatibility table](https://kangax.github.io/compat-table/es6/#safari9) and find the "SF" columns to see the language support for different versions of Safari.
@@ -61,3 +67,9 @@ var name = "Brandon"
 console.log(`Hi, ${name}!`)
 #    =>  Hi, Brandon!
 ```
+
+<div align=right><kbd><strong>
+    <a href="Using-JavaScript-for-Automation">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Getting-the-Application-Instance">next →</a>
+</strong></kbd></div>
