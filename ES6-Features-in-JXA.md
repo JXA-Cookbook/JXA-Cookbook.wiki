@@ -4,6 +4,8 @@
     <a href="Getting-the-Application-Instance">next →</a>
 </strong></kbd></div><br>
 
+> **Update:** As of macOS Sierra, the JXA JavaScriptCore is that from Safari 10+, which supports *100%* of ES6, according to Kangax's table! Go wild, if your scripts will only ever run on Sierra and above. `(=`
+
 From my experimentation, it turned out that JXA supports __some__ ES6 features!
 
 Support for javascript language features is dependent on the version of OSX. JXA uses a version of the JavaScriptCore engine that seems to correspond with the version of Safari that is bundled with the OS. So in Yosemite, it's Safari 8. In El Capitan, it's Safari 9. See [kangax's compatibility table](https://kangax.github.io/compat-table/es6/#safari9) and find the "SF" columns to see the language support for different versions of Safari.
