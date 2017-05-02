@@ -2,7 +2,7 @@
     <a href="Using-JavaScript-for-Automation">← previous</a>
     · · · · · · · · · · · · · ·
     <a href="Getting-the-Application-Instance">next →</a>
-</strong></kbd></div>
+</strong></kbd></div><br>
 
 From my experimentation, it turned out that JXA supports __some__ ES6 features!
 
