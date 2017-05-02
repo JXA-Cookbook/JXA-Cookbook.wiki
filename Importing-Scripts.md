@@ -1,3 +1,8 @@
+<div align=right><kbd><strong>
+    <a href="Shell-and-CLI-Interactions">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="iTunes">next →</a>
+</strong></kbd></div><br>
 
 This page lists various approaches of importing JavaScript code from other files.
 
@@ -124,3 +129,9 @@ var require = function (path) {
   return module.exports;
 };
 ```
+
+<div align=right><kbd><strong>
+    <a href="Shell-and-CLI-Interactions">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="iTunes">next →</a>
+</strong></kbd></div>
