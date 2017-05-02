@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="Getting-the-Application-Instance">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="User-Interaction-with-Files-and-Folders">next →</a>
+</strong></kbd></div><br>
+
 [display alert]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW11
 [display dialog]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW12
 [choose from list]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW7
@@ -137,3 +143,9 @@ __AppleScript Equivalent:__ `set volume output volume 10`
 app.includeStandardAdditions = true
 app.setVolume(null, {outputVolume: 100})
 ```
+
+<div align=right><kbd><strong>
+    <a href="Getting-the-Application-Instance">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="User-Interaction-with-Files-and-Folders">next →</a>
+</strong></kbd></div>
