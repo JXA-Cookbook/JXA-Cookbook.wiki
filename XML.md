@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="Script-Editor">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Examples">next →</a>
+</strong></kbd></div>
+
 Using NSXML XQuery from JXA
 ---------------------------
 
@@ -56,3 +62,9 @@ function run() {
 
 For a slightly fuller version, which parses all OPML outline attributes (not just 'text'), see:
 [Parse OPML in OS X 10.10 JXA using $.NSXMLDocument](https://gist.github.com/RobTrew/885ae95bedf369c613f2)
+
+<div align=right><kbd><strong>
+    <a href="Script-Editor">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Examples">next →</a>
+</strong></kbd></div>
