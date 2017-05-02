@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="iTunes">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="System-Events">next →</a>
+</strong></kbd></div>
+
 Sign in and out of accounts
 ---------------------------
 
@@ -44,3 +50,9 @@ else {
 // Suppress last result output
 $.exit(0)
 ```
+
+<div align=right><kbd><strong>
+    <a href="iTunes">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="System-Events">next →</a>
+</strong></kbd></div>
