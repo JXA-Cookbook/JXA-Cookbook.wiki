@@ -1,3 +1,9 @@
+<div align=right><kbd><strong>
+    <a href="Safari">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="XML">next →</a>
+</strong></kbd></div><br>
+
 OS X 10.10 Script Editor is one of a growing set of OS X and iOS editors in which text and basic editing operations can be scripted in Javascript. This means that we can write code for Script Editor, and reuse it in other editors, by wrapping basic editing functions in a shared set of function names. 
 
 A good basic vocabulary of functions for doing this can be found in iOS Drafts 4, which provides:
@@ -26,3 +32,9 @@ and also reuse the generic parts of the code in other editors, on OS X and iOS.
 
 We can save these scripts from Script Editor as compiled .scpt scripts, 
 and invoke them from a keyboard shortcut manager like KeyBoard Maestro, or FastScripts.
+
+<div align=right><kbd><strong>
+    <a href="Safari">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="XML">next →</a>
+</strong></kbd></div>
