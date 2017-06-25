@@ -7,6 +7,7 @@ __[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
  * [[Getting the Application Instance|Getting-the-Application-Instance]]
  * [[User Interactions|User-Interactions]]
  * [[User Interaction with Files and Folders|User-Interaction-with-Files-and-Folders]]
+ * [[Using Objective-C (ObjC) with JXA]]
  * [[Shell and CLI Interactions|Shell-and-CLI-Interactions]]
  * [[Importing Scripts|Importing-Scripts]]
  * [[iTunes|iTunes]]
