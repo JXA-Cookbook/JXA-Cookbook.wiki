@@ -12,7 +12,9 @@ Please contribute!  I am _not_ an expert nor experienced user with ObjC, let alo
 So, I am going to list the outline as h2 paragraphs, and we can fill in the blanks as we go, and reorder at any time.
 
 ## What is ObjC, and Why Should I use It?
-JXA has a built-in Objective-C bridge that enables you to access the file system and Cocoa frameworks.  This access is more powerful, and often much faster, that the traditional scripting-bridge that has long been used by AppleScript.  In many, if not most, cases where you might normally use a reference to the Finder, System Events, or a Shell Script, JXA ObjC can provide a much faster results.  Sometimes JXA ObjC will allow you to do things not otherwise possible.
+JXA has a built-in Objective-C bridge that enables you to access the file system and Cocoa frameworks, such as Foundation and AppKit.  This access is more powerful, and often much faster, that the traditional scripting-bridge that has long been used by AppleScript.  In many, if not most, cases where you might normally use a reference to the Finder, System Events, or a Shell Script, JXA ObjC can provide a much faster results.  Sometimes JXA ObjC will allow you to do things not otherwise possible.
+
+Using ObjC with JXA enables you design user interfaces for scripts that have the same look and feel of any other Cocoa app.
 
 
 ## Basics of Declaring and Using ObjC with JXA
