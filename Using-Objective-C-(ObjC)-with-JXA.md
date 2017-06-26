@@ -1,6 +1,11 @@
 # Using Objective C (ObjC) with JXA
 ![Under Construction](https://dl.dropboxusercontent.com/u/7107976/Images/Under-Construction-Bulldozer.gif)<br>
 2017-06-24  10:38 PM CT -- As the sign says, this page is under construction, and this is the FIRST, very rough, draft.
+
+#### Authors
+While we are in draft mode, I'd ask that each person who contributes identify him/herself here just so all know who is working on this page.
+* [JMichaelTX](https://github.com/JMichaelTX), 2017-06-24, originating author. 
+
 ## Purpose
 
 IMO, use of Objective-C, or "ObjC" as I'll refer to it, with JXA has very limited documentation, yet it is very powerful as we have seen with AppleScript Objective-C (ASObjC).  My proposed intent for this JXA page is to provide a major reference for this subject.  It  probably will be a combination of links to references, and some key examples.  If we get enough content, then maybe we will need some sub-pages.  If you see the intent of this page differently, then please speak (write) out, and let us all know your thoughts.
