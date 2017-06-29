@@ -1,6 +1,6 @@
 # Using Objective C (ObjC) with JXA
 ![Under Construction](https://dl.dropboxusercontent.com/u/7107976/Images/Under-Construction-Bulldozer.gif)<br>
-**Updated:  2017-06-28  7:27 PM CT**
+![Updated](https://user-images.githubusercontent.com/11052885/27666742-9eb026c8-5c3b-11e7-9201-ee256f70c4fa.gif)  **2017-06-28  7:27 PM CT**
 
 2017-06-24  10:38 PM CT -- As the sign says, this page is under construction, and this is the FIRST, very rough, draft.
 
