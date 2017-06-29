@@ -12,7 +12,7 @@ While we are in draft mode, I'd ask that each person who contributes identify hi
 
 ##### Table of Contents
 1. [Purpose](##Purpose)
-2. [What is ObjC, and Why Should I use It?](##What-is-ObjC, and Why Should I use It?)
+2. [What is ObjC, and Why Should I use It?](##What-is-ObjC-and-Why-Should-I-use-It)
 3. [Basics of Declaring and Using ObjC with JXA](##Basics-of-Declaring-and-Using-ObjC-with-JXA)
 4. [References](##References)
 5. [AppleScript ObjC Examples](##AppleScript-ObjC-Examples)
