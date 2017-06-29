@@ -8,6 +8,20 @@
 While we are in draft mode, I'd ask that each person who contributes identify him/herself here just so all know who is working on this page.  I'd love to turn over leadership of this page to a person more knowledgeable than I in JXA ObjC.
 * [JMichaelTX](https://github.com/JMichaelTX), 2017-06-24, originating author. 
 
+***
+
+##### Table of Contents
+1. [Purpose](##Purpose)
+2. [What is ObjC, and Why Should I use It?](##What-is-ObjC, and Why Should I use It?)
+3. [Basics of Declaring and Using ObjC with JXA](##Basics-of-Declaring-and-Using-ObjC-with-JXA)
+4. [References](##References)
+5. [AppleScript ObjC Examples](##AppleScript-ObjC-Examples)
+6. [Examples by Category](##Examples-by-Category)
+7. [Search Tools](##Search-Tools)
+8. [Related Issues](##Related-Issues)
+
+***
+
 ## Purpose
 
 IMO, use of Objective-C, or "ObjC" as I'll refer to it, with JXA has very limited documentation, yet it is very powerful as we have seen with AppleScript Objective-C (ASObjC).  My proposed intent for this JXA page is to provide a major reference for this subject.  It  probably will be a combination of links to references, and some key examples.  If we get enough content, then maybe we will need some sub-pages.  If you see the intent of this page differently, then please speak (write) out, and let us all know your thoughts.
@@ -99,12 +113,13 @@ on getUrlSource:urlStr
 end getUrlSource:
 ```
 
-### Search Tools
+## Search Tools
  
-### Related Issues
+## Related Issues
 
 1. [How to work with ObjC functions with pointer parameters?](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/27)
 2. [NSMatrix selectCell](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/26)
 3. [read file as class utf8](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/25)
 4. [Reading/setting input language ? (Requires reading CFStringRef or casting to NSString)](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/13)
 5. [getClipboardTypes()](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/12#issuecomment-162241060)
+***
