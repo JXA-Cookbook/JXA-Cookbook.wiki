@@ -1,5 +1,7 @@
 # Using Objective C (ObjC) with JXA
 ![Under Construction](https://dl.dropboxusercontent.com/u/7107976/Images/Under-Construction-Bulldozer.gif)<br>
+**Updated:  2017-06-28  7:27 PM CT**
+
 2017-06-24  10:38 PM CT -- As the sign says, this page is under construction, and this is the FIRST, very rough, draft.
 
 #### Authors
@@ -97,15 +99,12 @@ on getUrlSource:urlStr
 end getUrlSource:
 ```
 
-
-
-
-
 ### Search Tools
  
+### Related Issues
 
-
-
-
-
-
+1. [How to work with ObjC functions with pointer parameters?](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/27)
+2. [NSMatrix selectCell](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/26)
+3. [read file as class utf8](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/25)
+4. [Reading/setting input language ? (Requires reading CFStringRef or casting to NSString)](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/13)
+5. [getClipboardTypes()](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/12#issuecomment-162241060)
