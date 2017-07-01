@@ -7,6 +7,7 @@
 #### Authors
 While we are in draft mode, I'd ask that each person who contributes identify him/herself here just so all know who is working on this page.  I'd love to turn over leadership of this page to a person more knowledgeable than I in JXA ObjC.
 * [JMichaelTX](https://github.com/JMichaelTX), 2017-06-24, originating author. 
+* [Sancarn](https://github.com/Sancarn), 2017-07-01, contributor.
 
 ***
 
