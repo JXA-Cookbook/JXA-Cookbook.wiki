@@ -13,7 +13,7 @@ While we are in draft mode, I'd ask that each person who contributes identify hi
 ##### Table of Contents
 1. [Purpose](#purpose)
 2. [What is ObjC, and Why Should I use It?](#what-is-objc-and-why-should-i-use-it)
-3. [Basics of Declaring and Using ObjC with JXA](#basics-of-declaring-and-using-objc-with-jxa)
+3. [Basics of Declaring and Using ObjC with JXA](#JXA-ObjC-Bridge---The-Fundamentals)
 4. [References](#references)
 5. [AppleScript ObjC Examples](#applescript-objc-examples)
 6. [Examples by Category](#examples-by-category)
@@ -33,13 +33,172 @@ Please contribute!  I am _not_ an expert nor experienced user with ObjC, let alo
 So, I am going to list the outline as h2 paragraphs, and we can fill in the blanks as we go, and reorder at any time.
 
 ## What is ObjC, and Why Should I use It?
-JXA has a built-in Objective-C bridge that enables you to access the file system and Cocoa frameworks, such as Foundation and AppKit.  This access is more powerful, and often much faster, that the traditional scripting-bridge that has long been used by AppleScript.  In many, if not most, cases where you might normally use a reference to the Finder, System Events, or a Shell Script, JXA ObjC can provide a much faster results.  Sometimes JXA ObjC will allow you to do things not otherwise possible.
+JXA has a built-in Objective-C bridge that enables you to access the file system and Cocoa frameworks, such as Foundation and AppKit.  This access is more powerful, and often much faster, that the traditional scripting-bridge that has long been used by AppleScript.  In many, if not most, cases where you might normally use a reference to the Finder, System Events, or a Shell Script, JXA ObjC can provide a much faster results.
 
-Using ObjC with JXA enables you design user interfaces for scripts that have the same look and feel of any other Cocoa app.
+JXA ObjC will also allow you to do things which are not possible otherwise. For example, using the JXA-ObjC bridge enables you design user interfaces for scripts that have the same look and feel of any other Cocoa app.
 
+_It is worth noting that it is [technically possible](https://www.ibm.com/developerworks/aix/library/au-spunix_guiscripting/index.html) to do this sort of thing with shell scripts also. However it comes at increased difficulty._
 
-## Basics of Declaring and Using ObjC with JXA
-The primary access points for the Objective-C bridge are the global properties ObjC and $.
+## JXA-ObjC Bridge - The Fundamentals
+
+The primary access points for the Objective-C bridge are the global objects ObjC and $. Here we will cover the most important fundamentals you will need to get started with the JXA-ObjC bridge.
+
+### The `$` Object
+
+The `$` object is the main access point for all Objective C function calls. For example:
+
+```js
+str = $.NSString.alloc.initWithUTF8String('foo')
+str.writeToFileAtomically('/tmp/foo', true)
+```
+
+### The `ObjC` Object
+
+The `ObjC` Object deals with the bridge and how the javascript engine has access to / interprates Objective C objects. An analogy to how the `$` and `ObjC` objects work together is that the `ObjC` object builds the bridges which the `$` object uses to walk across.
+
+The most used part of the `ObjC` object is it's ability to load external frameworks. For example:
+
+```js
+ObjC.import('Cocoa')
+$.NSBeep()
+```
+
+By default if you tried to call the `$.NSBeep()` function you would receive an error, `!! Error on line 1: TypeError: undefined is not a function (evaluating '$.NSBeep()')`. This is because `NSBeep()` function is part of the Cocoa framework (Cocoa.framework). To enable you to use the `NSBeep()` function you need to first import Cocoa using `ObjC.import()` function.
+
+Note: `ObjC.import()` 'installs' ALL functions and constants into the $ object.
+
+You can also import system frameworks and custom frameworks by file path. [See the frameworks section of the documentation](https://developer.apple.com/library/content/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/Articles/OSX10-10.html#//apple_ref/doc/uid/TP40014508-CH109-SW1). In some cases these functions will have to be bound to the JavaScript environment using `ObjC.bindFunction()`
+
+### Syntax for calling ObjC functions
+
+Let's say we want to initiate a window object, because we are making a GUI. While looking through [the documentation](https://developer.apple.com/documentation/appkit/nswindow) we find out about the `init()` function. How do we call this function via the ObjC-JXA bridge?
+
+From the [documentation]((https://developer.apple.com/documentation/appkit/nswindow/1419477-init)) we can see the Objective C definition for this function is as follows:
+
+```
+init(contentRect:styleMask:backing:defer:)
+```
+
+The general rule for the conversion of these functions into JXA is:
+
+1. Capitalise the first letter of each name separated by a `:`.
+2. Move the brackets to the end of the function call.
+
+Ultimately, in this example, we get the following:
+
+```
+initContentRectStyleMaskBackingDefer()
+```
+
+In the ObjectiveC definition each 'name' before each colon represents a specific [variable type](https://en.wikipedia.org/wiki/Type_system#Fundamentals) that the function is expecting. We can see each of these types in the declaration:
+
+```
+init(contentRect: NSRect, 
+styleMask style: NSWindow.StyleMask, 
+backing backingStoreType: NSWindow.BackingStoreType, 
+defer flag: Bool)
+```
+
+Ultimately:
+
+ * The 1st parameter given to our function 'contentRect' should be of type [`NSRect`](https://developer.apple.com/documentation/foundation/nsrect)
+ * The 2nd parameter given to our function 'styleMask' should be of type [`NSWindow.StyleMask`](https://developer.apple.com/documentation/appkit/nswindow.stylemask)
+ * The 3rd parameter given to our function 'backing' should be of type [`NSWindow.BackingStoreType`](https://developer.apple.com/documentation/appkit/nswindow.backingstoretype)
+ * The 4th parameter given to our function 'defer' should be of type [`Boolean`](https://developer.apple.com/documentation/swift/bool)
+
+When we call our function therefore we need to provide these parameters in the order they are defined in the declaration.
+
+In Objective C the above function would be typically executed in the following manner:
+
+```
+NSRect frame = NSMakeRect(0, 0, 200, 200);
+NSWindow* window  = [[NSWindow alloc] initWithContentRect:frame
+                    styleMask:NSBorderlessWindowMask
+                    backing:NSBackingStoreBuffered
+                    defer:NO]
+```
+
+To give you a deeper understanding of the `[... ...]` syntax the name on the left hand side is a class, object or variable. The stuff on the right is a message which is sent to the class, object or variable on the left, causing that class to execute some function. So let's take this code apart:
+
+```
+[NSWindow alloc]
+```
+
+Here we send the ['alloc'](https://developer.apple.com/documentation/objectivec/nsobject/1571958-alloc) message to the 'NSWindow' class which creates a new instance of the class, returning a NSWindow object.
+
+```
+[<ourNewWindowObject> init...]
+```
+
+Here we send the init message to the new instance of the window object. The javascript equivalent of this would be:
+
+```
+(new NSWindow).init(...)
+```
+
+However, in JXA, Objective-C classes are not implemented like this. Instead we do the following:
+
+```
+$.NSWindow.alloc.initContentRectStyleMaskBackingDefer(...)
+```
+
+This funky syntax utterly confuses the picture of what is really going on behind the scenes, however it's simply part of the way JXA was implemented.
+
+To finish off, here's an example using this function from [Tyler Gaw's "Building OSX apps with JS" article](https://tylergaw.com/articles/building-osx-apps-with-js):
+
+```js
+var styleMask = $.NSTitledWindowMask | $.NSClosableWindowMask | $.NSMiniaturizableWindowMask;
+var windowHeight = 85;
+var windowWidth = 600;
+var window = $.NSWindow.alloc.initWithContentRectStyleMaskBackingDefer(
+  $.NSMakeRect(0, 0, windowWidth, windowHeight),
+  styleMask,
+  $.NSBackingStoreBuffered,
+  false
+);
+```
+
+### Passing variables by reference
+
+Let's say we want a function which, given a filepath, determines whether:
+
+1. That file path exists on the filesystem.
+2. Whether that file path is a directory or an extension-less file.
+
+Fortunately we are in luck because Objective-C provides a function exactly for doing this! That function is:
+
+```objc
+- (BOOL)fileExistsAtPath:(NSString *)path 
+             isDirectory:(BOOL *)isDirectory;
+```
+
+In the [documentation for this function](https://developer.apple.com/documentation/foundation/nsfilemanager/1410277-fileexistsatpath?language=objc) we can also see an example of this function being used:
+
+```objc
+BOOL isDir;
+NSFileManager *fileManager = [[NSFileManager alloc] init];
+if ([fileManager fileExistsAtPath:fontPath isDirectory:&isDir] ...
+```
+
+Interestingly we can see the ampersand `&` symbol is next to the variable `isDir`. In Objective-C (and many other C languages) this means we are passing the variable '_by reference_' to the function. [See the difference between passing variables 'by reference' and 'by value' here.](https://stackoverflow.com/questions/373419/whats-the-difference-between-passing-by-reference-vs-passing-by-value)
+
+In javascript all variables, except objects, are passed to functions 'by value'. Passing objects to the function isn't the solution either:
+
+```js
+isDir={}
+$.NSFileManager.alloc.init.fileExistsAtPathIsDirectory("/Users/Sancarn/Desktop/D.png",isDir)
+console.log(Object.keys(isDir)) //==> []
+```
+
+The solution to this problem, in JXA, is to use the special `Ref()` function provided by the JXA team.
+
+```js
+isDir=Ref()  //set up a variable which can be passed by reference to ObjC functions.
+$.NSFileManager.alloc.init.fileExistsAtPathIsDirectory("/Users/Sancarn/Desktop/D.png",isDir)
+isDir[0]     //get the data from the variable
+```
+
+All data returned by ObjectiveC will always be in `<varName>[0]`.
 
 ## References
 ### Apple
@@ -112,6 +271,10 @@ on getUrlSource:urlStr
   return theString
 end getUrlSource:
 ```
+
+### Dealing with displays
+
+[This repository](https://github.com/sancarn/JXA-General/tree/master/Pictures) contains 4 examples of how to manipulate and harvest information from the displays. This can only be done with the ObjC libraries and are great use cases for using the JXA-ObjC bridge.
 
 ## Search Tools
  
