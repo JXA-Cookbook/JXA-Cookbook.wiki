@@ -38,8 +38,6 @@ JXA has a built-in Objective-C bridge that enables you to access the file system
 
 JXA ObjC will also allow you to do things which are not possible otherwise. For example, using the JXA-ObjC bridge enables you design user interfaces for scripts that have the same look and feel of any other Cocoa app.
 
-_It is worth noting that it is [technically possible](https://www.ibm.com/developerworks/aix/library/au-spunix_guiscripting/index.html) to do this sort of thing with shell scripts also. However it comes at increased difficulty._
-
 ## JXA-ObjC Bridge - The Fundamentals
 
 Here we will cover the most important fundamentals you will need to get started with the JXA-ObjC bridge.
