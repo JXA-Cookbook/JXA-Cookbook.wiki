@@ -42,7 +42,7 @@ _It is worth noting that it is [technically possible](https://www.ibm.com/develo
 
 ## JXA-ObjC Bridge - The Fundamentals
 
-The primary access points for the Objective-C bridge are the global objects ObjC and $. Here we will cover the most important fundamentals you will need to get started with the JXA-ObjC bridge.
+Here we will cover the most important fundamentals you will need to get started with the JXA-ObjC bridge.
 
 ### The `$` Object
 
