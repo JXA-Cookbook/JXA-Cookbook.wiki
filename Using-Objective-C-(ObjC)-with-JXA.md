@@ -144,7 +144,7 @@ However, in JXA, Objective-C classes are not implemented like this. Instead we d
 $.NSWindow.alloc.initContentRectStyleMaskBackingDefer(...)
 ```
 
-> _Note: `alloc` is called without parentheses. If you try to call `alloc` as if it were a function `alloc()`, you will get an error: `TypeError: Object is not a function`. `alloc` is an imported Objective-C class and in JXA is actually a special object. It is not a method as in Objective-C. It points back to the class but the use of `.alloc.` is still required to be able to call `init` methods._
+> _Note: `alloc` is called without parentheses. If you try to call `alloc` as if it were a function `alloc()`, you will get an error: `TypeError: Object is not a function`. The `alloc` property in JXA is actually a special object. It is not a method as in Objective-C. It points back to the class but the use of `.alloc.` is still required to be able to call `init` methods._
 
 This funky syntax utterly confuses the picture of what is really going on behind the scenes, however it's simply part of the way JXA was implemented.
 
