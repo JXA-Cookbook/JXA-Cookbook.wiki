@@ -56,7 +56,7 @@ str.writeToFileAtomically('/tmp/foo', true)
 
 ### The `ObjC` Object
 
-The `ObjC` Object deals with the bridge and how the javascript engine has access to / interprates Objective C objects. An analogy to how the `$` and `ObjC` objects work together is that the `ObjC` object builds the bridges which the `$` object uses to walk across.
+The `ObjC` Object deals with the bridge and how the JavaScript engine has access to / interprets Objective C objects. An analogy to how the `$` and `ObjC` objects work together is that the `ObjC` object builds the bridges which the `$` object uses to walk across.
 
 The most used part of the `ObjC` object is it's ability to load external frameworks. For example:
 
@@ -132,7 +132,7 @@ Here we send the ['alloc'](https://developer.apple.com/documentation/objectivec/
 [<ourNewWindowObject> init...]
 ```
 
-Here we send the init message to the new instance of the window object. The javascript equivalent of this would be:
+Here we send the init message to the new instance of the window object. The JavaScript equivalent of this would be:
 
 ```
 (new NSWindow).init(...)
@@ -184,7 +184,7 @@ if ([fileManager fileExistsAtPath:fontPath isDirectory:&isDir] ...
 
 Interestingly we can see the ampersand `&` symbol is next to the variable `isDir`. In Objective-C (and many other C languages) this means we are passing the variable '_by reference_' to the function. [See the difference between passing variables 'by reference' and 'by value' here.](https://stackoverflow.com/questions/373419/whats-the-difference-between-passing-by-reference-vs-passing-by-value)
 
-In javascript all variables, except objects, are passed to functions 'by value'. Passing objects to the function isn't the solution either:
+In JavaScript all variables, except objects, are passed to functions 'by value'. Passing objects to the function isn't the solution either:
 
 ```js
 isDir={}
