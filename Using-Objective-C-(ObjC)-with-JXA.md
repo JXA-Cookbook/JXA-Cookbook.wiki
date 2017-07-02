@@ -134,15 +134,17 @@ Here we send the ['alloc'](https://developer.apple.com/documentation/objectivec/
 
 Here we send the init message to the new instance of the window object. The JavaScript equivalent of this would be:
 
-```
+```js
 (new NSWindow).init(...)
 ```
 
 However, in JXA, Objective-C classes are not implemented like this. Instead we do the following:
 
-```
+```js
 $.NSWindow.alloc.initContentRectStyleMaskBackingDefer(...)
 ```
+
+Note that the use of `alloc` does not use parentheses. If you try this, you will get an error: `TypeError: Object is not a function`. `alloc` on an imported Objective-C class in JXA is actually a special object and not a method as in Objective-C. It points back to the class but the use of `.alloc.` is still required to be able to call init methods.
 
 This funky syntax utterly confuses the picture of what is really going on behind the scenes, however it's simply part of the way JXA was implemented.
 
@@ -182,7 +184,7 @@ NSFileManager *fileManager = [[NSFileManager alloc] init];
 if ([fileManager fileExistsAtPath:fontPath isDirectory:&isDir] ...
 ```
 
-Interestingly we can see the ampersand `&` symbol is next to the variable `isDir`. In Objective-C (and many other C languages) this means we are passing the variable '_by reference_' to the function. [See the difference between passing variables 'by reference' and 'by value' here.](https://stackoverflow.com/questions/373419/whats-the-difference-between-passing-by-reference-vs-passing-by-value)
+Interestingly we can see the ampersand `&` symbol is next to the variable `isDir`. In Objective-C (and other C-like languages) this means we are passing the variable '_by reference_' to the function. [See the difference between passing variables 'by reference' and 'by value' here.](https://stackoverflow.com/questions/373419/whats-the-difference-between-passing-by-reference-vs-passing-by-value)
 
 In JavaScript all variables, except objects, are passed to functions 'by value'. Passing objects to the function isn't the solution either:
 
