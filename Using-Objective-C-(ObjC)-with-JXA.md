@@ -67,7 +67,7 @@ $.NSBeep()
 
 By default if you tried to call the `$.NSBeep()` function you would receive an error, `!! Error on line 1: TypeError: undefined is not a function (evaluating '$.NSBeep()')`. This is because `NSBeep()` function is part of the Cocoa framework (Cocoa.framework). To enable you to use the `NSBeep()` function you need to first import Cocoa using `ObjC.import()` function.
 
-Note: `ObjC.import()` 'installs' ALL functions and constants into the $ object.
+> _Note: `ObjC.import()` 'installs' ALL functions and constants into the $ object._
 
 You can also import system frameworks and custom frameworks by file path. [See the frameworks section of the documentation](https://developer.apple.com/library/content/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/Articles/OSX10-10.html#//apple_ref/doc/uid/TP40014508-CH109-SW1). In some cases these functions will have to be bound to the JavaScript environment using `ObjC.bindFunction()`
 
@@ -144,7 +144,7 @@ However, in JXA, Objective-C classes are not implemented like this. Instead we d
 $.NSWindow.alloc.initContentRectStyleMaskBackingDefer(...)
 ```
 
-_Note: `alloc` is called without parentheses. If you try to call `alloc` as if it were a function `alloc()`, you will get an error: `TypeError: Object is not a function`. `alloc` is an imported Objective-C class and in JXA is actually a special object. It is not a method as in Objective-C. It points back to the class but the use of `.alloc.` is still required to be able to call `init` methods._
+> _Note: `alloc` is called without parentheses. If you try to call `alloc` as if it were a function `alloc()`, you will get an error: `TypeError: Object is not a function`. `alloc` is an imported Objective-C class and in JXA is actually a special object. It is not a method as in Objective-C. It points back to the class but the use of `.alloc.` is still required to be able to call `init` methods._
 
 This funky syntax utterly confuses the picture of what is really going on behind the scenes, however it's simply part of the way JXA was implemented.
 
