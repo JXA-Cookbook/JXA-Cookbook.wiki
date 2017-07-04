@@ -280,6 +280,10 @@ end getUrlSource:
 
 [This repository](https://github.com/sancarn/JXA-General/tree/master/Pictures) contains 4 examples of how to manipulate and harvest information from the displays. This can only be done with the ObjC libraries and are great use cases for using the JXA-ObjC bridge.
 
+### GUIs
+
+[Tyler Gaw's GUI Examples](https://github.com/tylergaw/js-osx-app-examples)
+
 ## Search Tools
  
 ## Related Issues
