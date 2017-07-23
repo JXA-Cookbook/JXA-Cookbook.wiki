@@ -11,7 +11,7 @@
 
 You know, `alert`, `prompt` and `confirm` is missing. We can reimplement it in JavaScript for Automation!
 
-__Note:__ The `alert`, `prompt`, and `confirm` shims are available on [npm](https://www.npmjs.org/package/jxapp). To use it, see [this recipe](https://github.com/dtinth/JXA-Cookbook/wiki/Exotic-Recipes#requiring-other-commonjs-and-nodejs-modules-using-browserify).
+__Note:__ The `alert`, `prompt`, and `confirm` shims are available on [npm](https://www.npmjs.org/package/jxapp). To use it, see [this recipe](https://github.com/JXA-Cookbook/JXA-Cookbook/wiki/Importing-Scripts#lets-do-it).
 
 __Note:__ iTunes cannot display system alert dialogues by default (neither can any app). Use `app.includeStandardAdditions = true`. Credits: [Alex Guyot](http://www.macstories.net/tutorials/getting-started-with-javascript-for-automation-on-yosemite/)
 
