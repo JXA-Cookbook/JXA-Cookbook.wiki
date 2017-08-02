@@ -117,3 +117,78 @@ and by well over 300% with the rather simpler:
     · · · · · · · · · · · · · ·
     <a href="Shell-and-CLI-Interactions">next →</a>
 </strong></kbd></div>
+
+
+***
+### Getting Path Info From a Finder Item Object
+
+Apparently there is no direct method or property to get the path to a Finder Item object, so we must resort to using the `url` property, and extracting the path info from it.  Here is a demo script and function to do this.
+
+```javascript
+'use strict';
+var app = Application.currentApplication()
+app.includeStandardAdditions = true
+
+var finderApp = Application("Finder");
+var itemList  = finderApp.selection();
+var oItem      = itemList[0];
+var oItemPaths  = getPathInfo(oItem);
+
+/* --- oItemPaths Object Keys ---
+  oItemPaths.itemClass
+  oItemPaths.fullPath
+  oItemPaths.parentPath
+  oItemPaths.itemName
+*/
+
+console.log(JSON.stringify(oItemPaths, undefined, 4))
+
+//--- EXAMPLE RESULTS ---
+/* {
+    "itemClass": "folder",
+    "fullPath": "/Users/Shared/Dropbox/SW/DEV/JXA/JXA How To/File Mgt/",
+    "parentPath": "/Users/Shared/Dropbox/SW/DEV/JXA/JXA How To",
+    "itemName": "File Mgt"
+} */
+
+//~~~~~~~~~~~~~~~~~~~ END OF MAIN SCRIPT ~~~~~~~~~~~~~~~~~~~~~
+
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+function getPathInfo(pFinderItem) {    // @Path @Finder @File @Folder
+/*      Ver 2.0    2017-08-01
+---------------------------------------------------------------------------------
+  PURPOSE:  Get Object/Record of Finder Item Path Info
+  PARAMETERS:
+    • pFinderItem    | object  |  Finder Item object
+    
+  RETURNS:  Object with these Keys:
+              itemClass
+              fullPath
+              parentPath
+              itemName
+              
+  AUTHOR:  JMichaelTX
+—————————————————————————————————————————————————————————————————————————————————
+*/
+
+  var itemClass  = pFinderItem.class();  // returns "folder" if item is a folder.
+  var itemURL = pFinderItem.url();
+  var fullPath  = decodeURI(itemURL).slice(7);
+  
+  //--- Remove Trailing "/", if any, to handle folder item ---
+  var pathElem  = fullPath.replace(/\/$/,"").split('/')
+  
+  var  itemName   = pathElem.pop();
+  var parentPath = pathElem.join('/');
+  
+  return {
+    itemClass:   itemClass,
+    fullPath:    fullPath,
+    parentPath:  parentPath,
+    itemName:    itemName
+    };
+  
+} //~~~~~~~~~~~~~~~ END OF function getPathInfo ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+```
