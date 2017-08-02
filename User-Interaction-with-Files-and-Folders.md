@@ -8,6 +8,18 @@
 [choose file name]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW5
 [choose folder]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW6
 
+### Table of Contents
+
+  1. [Path Objects](Path-Objects)
+  1. [Open File Dialog](Open-File-Dialog)
+  1. [File Types](File-Types)
+  1. [Save File Dialog](Save-File-Dialog)
+  1. [Choose Folder](Choose-Folder)
+  1. [Get a List of Folder Contents](Get-a-List-of-Folder-Contents)
+  1. [Getting Path Info From a Finder Item Object](Getting-Path-Info-From-a-Finder-Item-Object)
+
+
+***
 
 Path Objects
 ----------------
