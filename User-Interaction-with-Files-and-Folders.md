@@ -10,13 +10,13 @@
 
 ### Table of Contents
 
-  1. [Path Objects](Path-Objects)
-  1. [Open File Dialog](Open-File-Dialog)
-  1. [File Types](File-Types)
-  1. [Save File Dialog](Save-File-Dialog)
-  1. [Choose Folder](Choose-Folder)
-  1. [Get a List of Folder Contents](Get-a-List-of-Folder-Contents)
-  1. [Getting Path Info From a Finder Item Object](#Getting-Path-Info-From-a-Finder-Item-Object)
+  1. [Path Objects](#path-objects)
+  1. [Open File Dialog](#open-file-dialog)
+  1. [File Types](#file-types)
+  1. [Save File Dialog](#save-file-dialog)
+  1. [Choose Folder](#choose-folder)
+  1. [Get a List of Folder Contents](#get-a-list-of-folder-contents)
+  1. [Getting Path Info From a Finder Item Object](#getting-path-info-from-a-finder-item-object)
 
 
 ***
