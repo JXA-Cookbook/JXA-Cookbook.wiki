@@ -16,7 +16,7 @@
   1. [Save File Dialog](Save-File-Dialog)
   1. [Choose Folder](Choose-Folder)
   1. [Get a List of Folder Contents](Get-a-List-of-Folder-Contents)
-  1. [Getting Path Info From a Finder Item Object](Getting-Path-Info-From-a-Finder-Item-Object)
+  1. [Getting Path Info From a Finder Item Object](#Getting-Path-Info-From-a-Finder-Item-Object)
 
 
 ***
