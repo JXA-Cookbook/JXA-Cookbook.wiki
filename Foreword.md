@@ -19,10 +19,10 @@ That's why I created this JavaScript for Automation cookbook. It features a lot 
 Contributions Welcome
 ---------------------
 
-But still, I don't have everything figured out. I am learning, like you. There is a lot to be discovered in this new JavaScript environment. So, to make it easy to edit and collaborate, I've put the contents on GitHub wiki, which anyone can contribute.
+But still, I don't have everything figured out. I am learning, like you. There is a lot to be discovered in this new JavaScript environment. So, to make it easy to edit and collaborate, I've put the contents on GitHub wiki, which anyone can contribute to.
 
 So, if you have anything to add to this cookbook, just hit that edit button.
-If you found any typo, also hit that edit button.
+If you find any typo, also hit that edit button.
 And if you have trouble understanding some part of the cookbook, you can [open a GitHub issue](https://github.com/dtinth/JXA-Cookbook/issues) on this repository.
 
 So, please enjoy automating your Mac with JavaScript, and hope you have fun! :smiley: 
