@@ -62,7 +62,7 @@ dog
 String Interpolation
 --------------------
 
-You can use ES6 string templates in JXA.
+You can use ES6 Template literals in JXA.
 
 ```javascript
 var name = "Brandon"
