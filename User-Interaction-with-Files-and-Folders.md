@@ -124,13 +124,6 @@ and by well over 300% with the rather simpler:
 })();
 ```
 
-<div align=right><kbd><strong>
-    <a href="User-Interactions">← previous</a>
-    · · · · · · · · · · · · · ·
-    <a href="Shell-and-CLI-Interactions">next →</a>
-</strong></kbd></div>
-
-
 ***
 ### Getting Path Info From a Finder Item Object
 
@@ -204,3 +197,10 @@ function getPathInfo(pFinderItem) {    // @Path @Finder @File @Folder
 
 
 ```
+
+<div align=right><kbd><strong>
+    <a href="User-Interactions">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Shell-and-CLI-Interactions">next →</a>
+</strong></kbd></div>
+
