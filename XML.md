@@ -19,13 +19,13 @@ function run() {
 	app.includeStandardAdditions = true;
 	
 	function readTextFromFile(strPath) {
-    	return $.NSString.stringWithContentsOfFile(strPath);
+    		return $.NSString.stringWithContentsOfFile(strPath);
 	}
 	
 	var strPath = (
 			app.chooseFile({withPrompt: "Choose OPML file:"})
-		).toString(), // Path → String
-		strXML = strPath ? readTextFromFile(strPath) : '';
+	).toString(), // Path → String
+	strXML = strPath ? readTextFromFile(strPath) : '';
 		
 	if (!strXML) return;
 	
