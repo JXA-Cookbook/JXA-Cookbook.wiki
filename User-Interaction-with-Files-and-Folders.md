@@ -191,7 +191,7 @@ function getPathInfo(pFinderItem) {    // @Path @Finder @File @Folder
     fullPath:    fullPath,
     parentPath:  parentPath,
     itemName:    itemName
-    };
+  };
   
 } //~~~~~~~~~~~~~~~ END OF function getPathInfo ~~~~~~~~~~~~~~~~~~~~~~~~~
 
