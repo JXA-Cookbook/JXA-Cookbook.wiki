@@ -25,7 +25,7 @@ The library script can be in one of the following locations:
 CommonJS + Browserify
 ---------------------
 
-Imagine that we can use JavaScript libraries likes Lo-Dash in JavaScript for Automation using a simple `require` call! It's now possible, thanks to [browserify](https://github.com/substack/node-browserify).
+Imagine that we can use JavaScript libraries likes [Ramda](http://ramdajs.com/) in JavaScript for Automation using a simple `require` call! It's now possible, thanks to [browserify](https://github.com/substack/node-browserify).
 
 Using Browserify, you can bundle a Node.js script with all their dependencies to run on a JXA environment. However, some things need to be taken care of:
 
