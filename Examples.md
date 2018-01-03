@@ -43,6 +43,11 @@ System Preferences
 * [__Toggling between two sound output devices__]
 (https://gist.github.com/RobTrew/2a57cd45fae7162ddf40)
 
+Input Methods
+-------------
+
+* [FooIME](https://github.com/jakwings/FooIME) &mdash; A simple input method performing ROT13 on the English output.
+
 Miscellaneous
 -------------
 
