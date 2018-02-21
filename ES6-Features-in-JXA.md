@@ -70,6 +70,40 @@ console.log(`Hi, ${name}!`)
 #    =>  Hi, Brandon!
 ```
 
+Arrow functions
+---------------
+
+Arrow function do work but there's a catch.
+
+```javascript
+const a = () => 1
+
+a()
+#    => 1
+```
+
+If creating a shebang file, this will work
+
+```javascript
+#!/usr/bin/env osascript -l JavaScript
+
+// Works
+function run(argv) {
+  console.log(JSON.stringify(argv));
+}
+```
+
+But this will not
+
+```javascript
+#!/usr/bin/env osascript -l JavaScript
+
+// Will not run
+const run = argv => {
+  console.log(JSON.stringify(argv));
+};
+```
+
 <div align=right><kbd><strong>
     <a href="Using-JavaScript-for-Automation">← previous</a>
     · · · · · · · · · · · · · ·
