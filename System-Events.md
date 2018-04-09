@@ -88,6 +88,8 @@ Menu items
 
 First you must enable `osascript` access under *Security & Privacy* :arrow_right: *Accessibility* in *Settings*. The only way to do this is to use a front-end tool [`tccutil.py`](https://github.com/jacobsalmela/tccutil) to add the entry (since `osascript` is not a `.app` bundle).
 
+_Note:_ as of MacOS Sierra (10.12), tccutil.py can no longer be used to grant access without disabling SIP.  See [https://github.com/jacobsalmela/tccutil/issues/18](https://github.com/jacobsalmela/tccutil/issues/18)
+
 Download the Python script and execute it like so:
 
 ```bash
