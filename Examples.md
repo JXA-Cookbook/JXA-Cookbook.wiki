@@ -34,6 +34,10 @@ Keyboard Maestro variables
 --------------------------
 * [__Finding, creating, reading and updating KM variables from JXA Javascript__](https://gist.github.com/RobTrew/3eb0911dc2c63feb8ae3) 
 
+Microsoft Outlook 2011
+--------------------------
+* [__Get reference to Outlook Message using the Message ID__](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/38#issuecomment-382477892)
+
 Properties which persist between script runs
 --------------------------
 * [__Using JSON.stringify() and JSON.parse() for persistent state__](https://gist.github.com/RobTrew/6bc1fcc997844faec3cf) 
