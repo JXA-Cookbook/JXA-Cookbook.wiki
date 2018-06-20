@@ -38,6 +38,10 @@ Microsoft Outlook 2011
 --------------------------
 * [__Get reference to Outlook Message using the Message ID__](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/38#issuecomment-382477892)
 
+Microsoft Outlook 2016
+--------------------------
+* [__Select next message in Outlook 2016 using Javascript__](https://gist.github.com/ddacunha/cc0a00580648550fbd931f569245d971)
+
 Properties which persist between script runs
 --------------------------
 * [__Using JSON.stringify() and JSON.parse() for persistent state__](https://gist.github.com/RobTrew/6bc1fcc997844faec3cf) 
