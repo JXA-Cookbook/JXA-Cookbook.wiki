@@ -183,7 +183,7 @@ function getPathInfo(pFinderItem) {    // @Path @Finder @File @Folder
   //--- Remove Trailing "/", if any, to handle folder item ---
   var pathElem  = fullPath.replace(/\/$/,"").split('/')
   
-  var  itemName   = pathElem.pop();
+  var itemName   = pathElem.pop();
   var parentPath = pathElem.join('/');
   
   return {
