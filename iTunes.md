@@ -74,15 +74,15 @@ itunes.activate()
 
 var se = Application('System Events')
 var proc = se.processes.byName('iTunes')
-var fileMenu = proc.menuBars[0].menuBarItems.byName('File')
-var devicesMenu = fileMenu.menus[0].menuItems.byName('Devices')
+var fileMenu = proc.menuBars[0].menuBarItems['File']
+var devicesMenu = fileMenu.menus[0].menuItems['Devices']
 var items = devicesMenu.menus[0].menuItems()
 
 // The menu item name here is dynamic, so using byName() will not work
 // The menu item will only be enabled if a *single* device is plugged in and it is not busy
-for (var i = 0, j < items.length; i < j; i++) {
-    if (items[i].enabled() && /^Sync /.test(items[i].title())) {
-        items[i].click()
+for (let item of items) {
+    if (item.enabled() && /^Sync /.test(item.title())) {
+        item.click()
     }
 }
 ```
@@ -94,12 +94,12 @@ var itunes = Application('iTunes')
 itunes.activate()
 
 var se = Application('System Events')
-var proc = se.processes.byName('iTunes')
+var proc = se.processes['iTunes']
 
 // Use the windows() properties to get the main window; most apps only have one
 var win = proc.windows[0]
-// Use the .byName() method to get the exact button by text value (this is not compatible with non-English environments)
-var button = win.buttons.byName("Check for Updates")
+// Use object syntax to get the exact button by text value (this is not compatible with non-English environments)
+var button = win.buttons['Check for Updates']
 // Click the button
 button.click()
 ```
