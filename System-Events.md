@@ -162,7 +162,19 @@ __AppleScript Equivalent:__ `tell application "System Events" to tell process "F
 The JavaScript version is quite different, requiring the action to be selected first, at which time `perform()` can be called on it.
 
 ```javascript
-se.processes.byName('Finder').windows[0].toolbars[0].actions.byName('AXShowMenu').perform();
+se.processes['Finder'].windows[0].toolbars[0].actions['AXShowMenu'].perform();
+```
+
+How to show the menu of the first item (`uiElements[0]`) on the dock:
+
+```javascript
+se.processes['Dock'].lists[0].uiElements[0].actions['AXShowMenu'].perform();
+
+// Now this will have a non-empty list of menu items
+se.processes['Dock'].lists[0].uiElements[0].menus[0].menuItems();
+
+// Click 'Hide'
+se.processes['Dock'].lists[0].uiElements[0].menus[0].menuItems['Hide'].click();
 ```
 
 <div align=right><kbd><strong>
