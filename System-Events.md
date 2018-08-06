@@ -121,7 +121,7 @@ var its = se.processes.byName('iTunes');
 
 Next, if security settings are set, we should be able to get the menu. Most applications will only have one `menuBar` however [some applications](http://stackoverflow.com/a/16497564/374110) will have more than one, such as a "tray icon". So while in AppleScript you would use `menu bar 1`, here you iterate from 0.
 
-All menu bars contiain a `menuBarItems` property, which also has a `byName()` convenience method.
+All menu bars contain a `menuBarItems` property, which also has a `byName()` convenience method.
 
 In `menuBarItems` you would find `Apple` (which is the Apple menu), an item with the name of the application, and the other menus after (if there are any).
 
