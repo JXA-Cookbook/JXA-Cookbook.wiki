@@ -41,10 +41,13 @@ Table of Contents
     * [[Open File Dialog|User-Interaction-with-Files-and-Folders#open-file-dialog]]
     * [[Save File Dialog|User-Interaction-with-Files-and-Folders#save-file-dialog]]
     * [[Choose Folder|User-Interaction-with-Files-and-Folders#choose-folder]]<span data-toc-end></span>
+* [[Using Objective C (ObjC) with JXA]] <span data-toc-begin="Using-Objective-C-(ObjC)-with-JXA"></span>
+    * [[ObjC bridge - The Fundamentals|Using-Objective-C-(ObjC)-with-JXA#jxa-objc-bridge---the-fundamentals]]
+<span data-toc-end></span>
 * [[Shell and CLI Interactions]] <span data-toc-begin="Shell-and-CLI-Interactions"></span>
     * [[Running Shell Scripts|Shell-and-CLI-Interactions#running-shell-scripts]]
-    * [[Accessing the environment|Shell-and-CLI-Interactions#accessing-the-environment]]
     * [[Arguments|Shell-and-CLI-Interactions#arguments]]
+    * [[Accessing the environment|Shell-and-CLI-Interactions#accessing-the-environment]]
     * [[Setting Exit Code|Shell-and-CLI-Interactions#setting-exit-code]]<span data-toc-end></span>
 * [[Importing Scripts]] from Other Files<span data-toc-begin="Importing-Scripts"></span>
     * [[JXA Libraries|Importing-Scripts#jxa-libraries]]
