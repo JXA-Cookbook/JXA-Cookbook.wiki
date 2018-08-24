@@ -4,7 +4,7 @@
     <a href="Shell-and-CLI-Interactions">next →</a>
 </strong></kbd></div><br>
 
-![Under Construction](https://dl.dropboxusercontent.com/u/7107976/Images/Under-Construction-Bulldozer.gif)<br>
+_Under Construction_<br>
  * 2017-06-24  10:38 PM CT -- As the sign says, this page is under construction, and this is the FIRST, very rough, draft.
 
 
