@@ -107,7 +107,7 @@ $.exit(123)
 ```
 
 <div align=right><kbd><strong>
-    <a href="User-Interaction-with-Files-and-Folders">← previous</a>
+    <a href="Using-Objective-C-(ObjC)-with-JXA">← previous</a>
     · · · · · · · · · · · · · ·
     <a href="Importing-Scripts">next →</a>
 </strong></kbd></div>
