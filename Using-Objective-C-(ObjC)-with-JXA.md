@@ -299,7 +299,6 @@ end getUrlSource:
 3. [read file as class utf8](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/25)
 4. [Reading/setting input language ? (Requires reading CFStringRef or casting to NSString)](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/13)
 5. [getClipboardTypes()](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/12#issuecomment-162241060)
-***
 
 <div align=right><kbd><strong>
     <a href="User-Interaction-with-Files-and-Folders">← previous</a>
