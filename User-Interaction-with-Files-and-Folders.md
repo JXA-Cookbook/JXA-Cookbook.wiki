@@ -201,6 +201,6 @@ function getPathInfo(pFinderItem) {    // @Path @Finder @File @Folder
 <div align=right><kbd><strong>
     <a href="User-Interactions">← previous</a>
     · · · · · · · · · · · · · ·
-    <a href="Shell-and-CLI-Interactions">next →</a>
+    <a href="Using-Objective-C-(ObjC)-with-JXA">next →</a>
 </strong></kbd></div>
 
