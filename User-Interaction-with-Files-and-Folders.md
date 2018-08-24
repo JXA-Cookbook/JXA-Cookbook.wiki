@@ -1,7 +1,7 @@
 <div align=right><kbd><strong>
     <a href="User-Interactions">← previous</a>
     · · · · · · · · · · · · · ·
-    <a href="Shell-and-CLI-Interactions">next →</a>
+    <a href="Using-Objective-C-(ObjC)-with-JXA">next →</a>
 </strong></kbd></div>
 
 [choose file]: https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/reference/ASLR_cmds.html#//apple_ref/doc/uid/TP40000983-CH216-SW4
