@@ -300,3 +300,9 @@ end getUrlSource:
 4. [Reading/setting input language ? (Requires reading CFStringRef or casting to NSString)](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/13)
 5. [getClipboardTypes()](https://github.com/JXA-Cookbook/JXA-Cookbook/issues/12#issuecomment-162241060)
 ***
+
+<div align=right><kbd><strong>
+    <a href="User-Interaction-with-Files-and-Folders">← previous</a>
+    · · · · · · · · · · · · · ·
+    <a href="Shell-and-CLI-Interactions">next →</a>
+</strong></kbd></div><br>
