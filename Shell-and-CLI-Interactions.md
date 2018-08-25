@@ -58,7 +58,6 @@ Arguments
 You can also use `NSProcessInfo` with the `arguments` array:
 
 ```javascript
-ObjC.import('Foundation')
 
 var args = $.NSProcessInfo.processInfo.arguments
 
