@@ -20,7 +20,7 @@ While we are in draft mode, I'd ask that each person who contributes identify hi
 
 ***
 
-##### Table of Contents
+### Table of Contents
 1. [Purpose](#purpose)
 2. [What is ObjC, and Why Should I use It?](#what-is-objc-and-why-should-i-use-it)
 3. [JXA-ObjC bridge - The Fundamentals](#jxa-objc-bridge---the-fundamentals)
