@@ -84,7 +84,6 @@ $.getenv('_') // This should always be '/usr/bin/osascript'
 To get all of the environment variables, use `NSProcessInfo` and unwrap the `environment` dictionary to an object, then unwrap each string:
 
 ```javascript
-ObjC.import('Foundation')
 var env = $.NSProcessInfo.processInfo.environment // -[[NSProcessInfo processInfo] environment]
 env = ObjC.unwrap(env)
 for (var k in env) {
