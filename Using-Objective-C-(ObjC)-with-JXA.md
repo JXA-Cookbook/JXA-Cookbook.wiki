@@ -24,9 +24,10 @@ While we are in draft mode, I'd ask that each person who contributes identify hi
 1. [Purpose](#purpose)
 2. [What is ObjC, and Why Should I use It?](#what-is-objc-and-why-should-i-use-it)
 3. [JXA-ObjC bridge - The Fundamentals](#jxa-objc-bridge---the-fundamentals)
-4. [References](#references)
-5. [AppleScript ObjC Examples](#applescript-objc-examples)
-6. [Examples by Category](#examples-by-category)
+4. [Expanding Asynchronous Operations using the Objective-C Bridge](#Expanding-Asynchronous-Operations-using-the-Objective-C-Bridge)
+5. [References](#references)
+6. [AppleScript ObjC Examples](#applescript-objc-examples)
+   - [Examples by Category](#examples-by-category)
 7. [Search Tools](#search-tools)
 8. [Related Issues](#related-issues)
 
@@ -210,11 +211,32 @@ isDir[0]     //get the data from the variable
 
 All data returned by ObjectiveC will always be in `<varName>[0]`.
 
+
+## Expanding Asynchronous Operations using the Objective-C Bridge
+
+> _I'm just adding a stub for this section to expand and in the next days._ </br>
+
+This section will deal primarily with the use of `$.system` and `$.NSTimer` to expand the asynchronous potential of JXA.
+
+While the section is still under construction, the reader can refer [to this stackoverflow post](https://stackoverflow.com/questions/37834749/settimout-with-javascript-for-automation#37842899) for an introduction to the topic.
+
+> a little history ___totally___ _a placeholder._ editing in next days
+>
+>_"Arguably the biggest development over the history of JavaScript has been the gradual introduction of asynchronous logic to the language from the early 2000s onward. This started with callbacks, introducing the .setTimeout() method..._
+>
+> Upon its original release JXA was completely synchronous, so it implied a setback in this department...
+
+Once the section is completed, I could consider making it into a separate page to avoid overloading this one with content, but I would first ask for approval.
+In the meanwhile I already added this stub to the page's __Table of Contents__ because I think the potential of the feature warrants it.
+
+***
+
+
 ## References
-### Apple
+#### Apple
 1. [JXA Objective-C Bridge](https://developer.apple.com/library/content/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/Articles/OSX10-10.html#//apple_ref/doc/uid/TP40014508-CH109-SW17), Apple macOS 10.10 Release Notes, Updated: 2015-09-16.
 
-### Other
+#### Other
 
 ## AppleScript ObjC Examples
 Hopefully we can convert each of these into JXA ObjC scripts.
@@ -291,6 +313,7 @@ end getUrlSource:
 [Tyler Gaw's GUI Examples](https://github.com/tylergaw/js-osx-app-examples)
 
 ## Search Tools
+
  
 ## Related Issues
 
