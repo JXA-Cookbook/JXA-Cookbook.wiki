@@ -13,7 +13,7 @@ __[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
  * [[iTunes|iTunes]]
  * [[Messages|Messages]]
  * [[System Events|System-Events]]
- * [[Safari|Safari]]
+ * [[Safari & Chrome|Safari-and-Chrome]]
  * [[Script Editor|Script-Editor]]
  * [[XML|XML]]
  * [[Examples|Examples]]<span data-toc-end></span>
