@@ -69,7 +69,7 @@ Table of Contents
     * [[Clicking menu items|System-Events#clicking-menu-items]]<span data-toc-end></span>
     <span data-toc-end></span>
   * [[Safari]] <span data-toc-begin="Safari"></span>
-    * [[Running Arbitrary JavaScript|Safari#running-arbitrary-javascript]]<span data-toc-end></span>
+    * [[Running Arbitrary JavaScript|Safari-and-Chrome#running-arbitrary-javascript]]<span data-toc-end></span>
 * [[Examples]] <span data-toc-begin="Examples"></span>
     * [[Finder|Examples#finder]]
     * [[iPhoto|Examples#iphoto]]
