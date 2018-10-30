@@ -12,7 +12,17 @@ var safari = Application('Safari')
 safari.doJavaScript('alert("Hello!")', { in: safari.windows[0].currentTab })
 ```
 
-Creating a new tab in the front window
+### Chrome
+
+You must allow JavaScript from Apple Events under _View_ > _Developer_ > _Allow JavaScript from Apple Events_.
+
+```javascript
+const chrome = Application('Google Chrome')
+const currentTab = chrome.windows[0].activeTab()
+currentTab.execute({javascript: 'alert("Hello")'})
+```
+
+Safari: Creating a new tab in the front window
 --------------------------------------
 
 ```javascript
