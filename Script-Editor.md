@@ -1,5 +1,5 @@
 <div align=right><kbd><strong>
-    <a href="Safari">← previous</a>
+    <a href="https://github.com/JXA-Cookbook/JXA-Cookbook/wiki/Safari-and-Chrome">← previous</a>
     · · · · · · · · · · · · · ·
     <a href="XML">next →</a>
 </strong></kbd></div><br>
