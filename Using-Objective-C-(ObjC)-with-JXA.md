@@ -35,7 +35,7 @@ While we are in draft mode, I'd ask that each person who contributes identify hi
 
 ## Purpose
 
-IMO, use of Objective-C, or "ObjC" as I'll refer to it, with JXA has very limited documentation, yet it is very powerful as we have seen with AppleScript Objective-C (ASObjC).  My proposed intent for this JXA page is to provide a major reference for this subject.  It  probably will be a combination of links to references, and some key examples.  If we get enough content, then maybe we will need some sub-pages.  If you see the intent of this page differently, then please speak (write) out, and let us all know your thoughts.
+Use of Objective-C, or "ObjC" as I'll refer to it, with JXA has very limited documentation, yet it is very powerful as we have seen with AppleScript Objective-C (ASObjC).  My proposed intent for this JXA page is to provide a major reference for this subject.  It  probably will be a combination of links to references, and some key examples.  If we get enough content, then maybe we will need some sub-pages.  If you see the intent of this page differently, then please speak (write) out, and let us all know your thoughts.
 
 I don't even have a good outline yet, so I'll just list the section titles that I see we need, without regard to order at this point.  At some point we will likely need to reorder the sections.
 
