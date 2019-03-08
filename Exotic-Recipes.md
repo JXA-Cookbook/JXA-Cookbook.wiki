@@ -46,7 +46,7 @@ Like CoffeeScript, using TypeScript is easily done by first compiling and then s
 jxa-lib also contains a library. In compiled form with browserify, a lot of cruft like calls to `ObjC.bindFunction` can be avoided. `malloc` can be correctly after using a standard import:
 
 ```javascript
-import { malloc } from 'jxa-lib/lib/stdlib';`
+import { malloc } from 'jxa-lib/stdlib';`
 ```
 
 An example of AppleScript to TypeScript:
