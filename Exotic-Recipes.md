@@ -43,7 +43,11 @@ Like CoffeeScript, using TypeScript is easily done by first compiling and then s
 
 [*jxa-lib*](https://github.com/Tatsh/jxa-lib) is available to provide type information. In an editor like VS Code, this makes figuring out which properties to use much simpler, including what arguments are passed. Not everything is included yet, but the most basic to many advanced use cases are possible.
 
-jxa-lib also contains a library. In compiled form with browserify, a lot of cruft like calls to `ObjC.bindFunction` can be avoided. `malloc` can be correctly after using a standard import: `import { malloc} from 'jxa-lib/lib/stdlib';`.
+jxa-lib also contains a library. In compiled form with browserify, a lot of cruft like calls to `ObjC.bindFunction` can be avoided. `malloc` can be correctly after using a standard import:
+
+```javascript
+import { malloc } from 'jxa-lib/lib/stdlib';`
+```
 
 An example of AppleScript to TypeScript:
 
