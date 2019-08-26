@@ -73,6 +73,14 @@ var tab = getTab("https://www.apple.com/");
 tab.url = "https://www.icloud.com/";
 ```
 
+Safari: Activating a particular tab
+--------------------------------------
+
+```javascript
+var tab = getTab("https://www.apple.com/");
+safari.windows[0].currentTab = tab;
+```
+
 <div align=right><kbd><strong>
     <a href="System-Events">← previous</a>
     · · · · · · · · · · · · · ·
