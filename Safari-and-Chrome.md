@@ -39,6 +39,40 @@ function run() {
 // Application("Safari").windows.at(0).tabs.at(4)
 ```
 
+Safari: Getting the tab that contains a particular web page
+--------------------------------------
+
+```javascript
+var safari = Application('Safari');
+
+/* Returns the first tab that contains a page whose URL starts with the provided URL */
+function getTab(url, window) {
+	var result;
+	window = window || safari.windows[0];
+	for (var index in window.tabs) {
+		var tab = window.tabs[index];
+		var tabURL = tab.url();
+		if (tabURL.startsWith(url)) {
+			result = tab;
+			break;
+		}
+	}
+	return result;
+}
+
+var tab = getTab("https://www.apple.com/");
+
+var fullURL = tab.url();
+```
+
+Safari: Loading a web page in a particular tab
+--------------------------------------
+
+```javascript
+var tab = getTab("https://www.apple.com/");
+tab.url = "https://www.icloud.com/";
+```
+
 <div align=right><kbd><strong>
     <a href="System-Events">← previous</a>
     · · · · · · · · · · · · · ·
