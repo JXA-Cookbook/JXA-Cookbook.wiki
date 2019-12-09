@@ -29,13 +29,13 @@ Imagine that we can use JavaScript libraries likes [Ramda](http://ramdajs.com/) 
 
 Using Browserify, you can bundle a Node.js script with all their dependencies to run on a JXA environment. However, some things need to be taken care of:
 
-- No `global` and `window` variable exist, but the global object can be accessed using `this`. Some node modules checks for `global` and `window` instead of `this`.
+- No `global` and `window` variable exist, but the global object can be accessed using `this` at the top level. (At lower scopes you should be able to find it under the name of [`globalThis`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)) Some node modules checks for `global` and `window` instead of `this`.
 - The resulting "browserified" script returns a function, which will always be printed when execution finishes.
 
 With that in mind, we can create a command to run a Node.js script like this:
 
 ```bash
-(echo 'window = this;'; browserify file.js; echo ';ObjC.import("stdlib");$.exit(0)') | osascript -l JavaScript
+(echo 'global = window = this;'; browserify file.js; echo ';ObjC.import("stdlib");$.exit(0)') | osascript -l JavaScript
 ```
 
 One benefit of this approach is that the resulting script is portable, because all dependencies are bundled up inside a single JavaScript file.
