@@ -229,6 +229,14 @@ While the section is still under construction, the reader can refer [to this sta
 Once the section is completed, I could consider making it into a separate page to avoid overloading this one with content, but I would first ask for approval.
 In the meanwhile I already added this stub to the page's __Table of Contents__ because I think the potential of the feature warrants it.
 
+## Using the C part of the Objective-C bridge
+
+The Objective-C bridge naturally has some degree of C support. A list of system headers are available in the [JXA Objective-C Bridge](https://developer.apple.com/library/content/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/Articles/OSX10-10.html#//apple_ref/doc/uid/TP40014508-CH109-SW17) documentation, and they should suffice for most lightweight scripting applications.
+
+For an example involving pointers and allocation, see issue 27.
+
+_This section intends to cover the basics of C interoperability, up to the point of introducing `dlopen()` for open-ended extension. It is possible to import `dyld`, but `dlfcn` is not defined; `bindFunction` may be enough for it though. Constants and macros will need manual attention, although someone at this point should have come up with a C macro parsing toy._
+
 ***
 
 
