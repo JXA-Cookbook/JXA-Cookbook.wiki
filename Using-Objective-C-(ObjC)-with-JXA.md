@@ -74,7 +74,7 @@ $.NSBeep()
 
 By default if you tried to call the `$.NSBeep()` function you would receive an error, `!! Error on line 1: TypeError: undefined is not a function (evaluating '$.NSBeep()')`. This is because `NSBeep()` function is part of the Cocoa framework (Cocoa.framework). To enable you to use the `NSBeep()` function you need to first import Cocoa using `ObjC.import()` function.
 
-> _Note: `ObjC.import()` 'installs' ALL functions and constants into the $ object._
+> _Note: `ObjC.import()` 'installs' ALL functions and constants into the $ object._ It is impossible to list all available identifiers to `$` without trying all alphabetical indices.
 
 You can also import system frameworks and custom frameworks by file path. [See the frameworks section of the documentation](https://developer.apple.com/library/content/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/Articles/OSX10-10.html#//apple_ref/doc/uid/TP40014508-CH109-SW1). In some cases these functions will have to be bound to the JavaScript environment using `ObjC.bindFunction()`
 
@@ -233,7 +233,35 @@ In the meanwhile I already added this stub to the page's __Table of Contents__ b
 
 The Objective-C bridge naturally has some degree of C support. A list of system headers are available in the [JXA Objective-C Bridge](https://developer.apple.com/library/content/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/Articles/OSX10-10.html#//apple_ref/doc/uid/TP40014508-CH109-SW17) documentation, and they should suffice for most lightweight scripting applications.
 
-For an example involving pointers and allocation, see issue 27.
+### More on Ref
+
+The `Ref()` function generates a proxy to handle read-write indexing of pointers. Its behavior is correct for the type it is given as a string argument. (See [rule](https://developer.apple.com/library/archive/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/Articles/OSX10-10.html#//apple_ref/doc/uid/TP40014508-CH109-SW1914508-CH109-SW1).) The readonly `type` property can be accessed to determine its type:
+
+```JS
+Ref('double').type // "d"
+Ref('void**').type // "^^v"
+Ref('NSString').type // "S"
+Ref('CFString').type // "C" (seems to hold for all CoreFoundation classes)
+```
+
+The `Ref` function also accepts types of the form it produces. It crashes the entire script when it encounters invalid types such as `CFNumber**`, as of macOS 10.15.1. Passing in an unknown type causes Ref to fall back to indexing by bytes similar to a JavaScript [`ArrayBuffer`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer). Dereferencing a `Ref` that points to a pointer produces another `Ref`:
+
+```JS
+Ref('void**')[0].type // "^v"
+```
+
+A new `Ref` object is filled with zero in its memory cell.  Dereferences a `NULL` pointer crashes the entire script.
+
+### Using pointers
+Since the `void` type always dereferences to `undefined` by `Ref`, all `stdlib` functions operating on `void*` acts as if they are operating on `uint8_t*` (this name is not supported) instead. For an example involving pointers and allocation, see issue 27. 
+
+It is unknown whether pointers can be effectively coerced between each other and into integer types. Possible approaches to try include:
+* Type plays on methods defined by `registerSubclass`.
+* A custom Objective-C Framework.
+
+Byte data can always be converted from/to `ArrayBuffer` in a loop. The JavaScript `DataView` API should make it easy to work with typed data in there.
+
+### Using external libraries
 
 _This section intends to cover the basics of C interoperability, up to the point of introducing `dlopen()` for open-ended extension. It is possible to import `dyld`, but `dlfcn` is not defined; `bindFunction` may be enough for it though. Constants and macros will need manual attention, although someone at this point should have come up with a C macro parsing toy._
 
