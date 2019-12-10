@@ -241,10 +241,12 @@ The `Ref()` function generates a proxy to handle read-write indexing of pointers
 Ref('double').type // "d"
 Ref('void**').type // "^^v"
 Ref('NSString').type // "S"
-Ref('CFString').type // "C" (seems to hold for all CoreFoundation classes)
+Ref('CFString').type // "C" (this is the "rawbuffer" type)
 ```
 
-The `Ref` function also accepts types of the form it produces. It crashes the entire script when it encounters invalid types such as `CFNumber**`, as of macOS 10.15.1. Passing in an unknown type causes Ref to fall back to indexing by bytes similar to a JavaScript [`ArrayBuffer`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer). Dereferencing a `Ref` that points to a pointer produces another `Ref`:
+The `Ref` function also accepts types of the form it produces. It crashes the entire script when it encounters invalid types such as `CFNumber**`, as of macOS 10.15.1. The "C" type indexes by bytes similar to a JavaScript [`ArrayBuffer`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer). Unknown types are also indexed as if they are "C".
+
+Dereferencing a `Ref` that points to a pointer produces another `Ref`:
 
 ```JS
 Ref('void**')[0].type // "^v"
@@ -253,7 +255,14 @@ Ref('void**')[0].type // "^v"
 A new `Ref` object is filled with zero in its memory cell.  Dereferences a `NULL` pointer crashes the entire script.
 
 ### Using pointers
-Since the `void` type always dereferences to `undefined` by `Ref`, all `stdlib` functions operating on `void*` acts as if they are operating on `uint8_t*` (this name is not supported) instead. For an example involving pointers and allocation, see issue 27. 
+Since the `void` type always dereferences to `undefined` by `Ref`, all functions declared by `bindFunction` returning an `void*` returns a byte buffer view (type `C`) instead. For an example involving pointers and allocation, see issue 27.
+
+```JS
+ObjC.import('stdlib')
+ObjC.bindFunction('malloc', ['void*', ['int']])
+$.malloc(4).type    // "C"
+$.malloc(4)[0].type // undefined
+```
 
 It is unknown whether pointers can be effectively coerced between each other and into integer types. Possible approaches to try include:
 * Type plays on methods defined by `registerSubclass`.
