@@ -22,14 +22,15 @@ While we are in draft mode, I'd ask that each person who contributes identify hi
 
 ### Table of Contents
 1. [Purpose](#purpose)
-2. [What is ObjC, and Why Should I use It?](#what-is-objc-and-why-should-i-use-it)
-3. [JXA-ObjC bridge - The Fundamentals](#jxa-objc-bridge---the-fundamentals)
-4. [Expanding Asynchronous Operations using the Objective-C Bridge](#Expanding-Asynchronous-Operations-using-the-Objective-C-Bridge)
-5. [References](#references)
-6. [AppleScript ObjC Examples](#applescript-objc-examples)
+1. [What is ObjC, and Why Should I use It?](#what-is-objc-and-why-should-i-use-it)
+1. [JXA-ObjC bridge - The Fundamentals](#jxa-objc-bridge---the-fundamentals)
+1. [Expanding Asynchronous Operations using the Objective-C Bridge](#Expanding-Asynchronous-Operations-using-the-Objective-C-Bridge)
+1. [Using the C part of the Objective-C bridge](#Using-the-C-part-of-the-Objective-C-bridge)
+1. [References](#references)
+1. [AppleScript ObjC Examples](#applescript-objc-examples)
    - [Examples by Category](#examples-by-category)
-7. [Search Tools](#search-tools)
-8. [Related Issues](#related-issues)
+1. [Search Tools](#search-tools)
+1. [Related Issues](#related-issues)
 
 ***
 
@@ -214,20 +215,18 @@ All data returned by ObjectiveC will always be in `<varName>[0]`.
 
 ## Expanding Asynchronous Operations using the Objective-C Bridge
 
-> _I'm just adding a stub for this section to expand and in the next days._ </br>
+Arguably the biggest development over the history of JavaScript has been the gradual introduction of asynchronous logic to the language from the early 2000s onward. This started with callbacks, introducing the `setTimeout()` method.
 
-This section will deal primarily with the use of `$.system` and `$.NSTimer` to expand the asynchronous potential of JXA.
+Compared to web JS and NodeJS, JXA has a significant lack of asynchronous timer utilities. `Promise` is available, but there is no native `setTimeout`. The only tool provided is `delay()`, a blocking wait function that allows nothing else to happen.
 
-While the section is still under construction, the reader can refer [to this stackoverflow post](https://stackoverflow.com/questions/37834749/settimout-with-javascript-for-automation#37842899) for an introduction to the topic.
+The lack of `setTimeout` can be polyfilled using `$.NSTimer`. See [this StackOverFlow answer](https://stackoverflow.com/a/41087510) for an idea about what you need to do. Since the asynchronous execution model is kept, everything from closures to callbacks should work.
 
-> a little history ___totally___ _a placeholder._ editing in next days
->
->_"Arguably the biggest development over the history of JavaScript has been the gradual introduction of asynchronous logic to the language from the early 2000s onward. This started with callbacks, introducing the .setTimeout() method..._
->
-> Upon its original release JXA was completely synchronous, so it implied a setback in this department...
+Alternatively, if you are looking to do a non-JS task asynchronously, you can simply do `$.system("yourCommand &")`. This [tells the shell to](https://stackoverflow.com/questions/6962156) run the command in the background. You will not be able to get the return value of the command in any callback.
 
+<!--
 Once the section is completed, I could consider making it into a separate page to avoid overloading this one with content, but I would first ask for approval.
 In the meanwhile I already added this stub to the page's __Table of Contents__ because I think the potential of the feature warrants it.
+-->
 
 ## Using the C part of the Objective-C bridge
 
