@@ -54,6 +54,11 @@ osascript -l JavaScript -e 'Application("iTunes").currentTrack.name()'
 
 The result of the last statement will be printed out, similar to when you call `eval()`.
 
+## Running the debugger
+You can use the `debugger` statement to start a Safari inspector for your script instance. To set this up, first open Safari and mouse over the "Develop" menu. Navigate to the one with your computer name, and enable "Automatically show Web Inspector for JSContexts".
+
+As long as Safari is running, the inspector will now pop open every time you use the [`debugger` statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) in JXA.
+
 <div align=right><kbd><strong>
     <a href="Conventions-Used-in-This-Cookbook">← previous</a>
     · · · · · · · · · · · · · ·
