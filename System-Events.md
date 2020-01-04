@@ -56,7 +56,7 @@ if (clipStr === "[NONE]") {
   app.displayAlert(msgStr)
 }
 ```
-For a list of key codes to use with `.keyCode()`, see [this codemacs.com blog post](http://www.codemacs.com/coding/applescript/applescript-key-codes-reference.8288271.htm), or use the free [`Key Codes` application](https://itunes.apple.com/us/app/key-codes/id414568915?mt=12).
+For a list of key codes to use with `.keyCode()`, see [the _Complete list of AppleScript key codes_ on the Eastman Reference website](https://eastmanreference.com/complete-list-of-applescript-key-codes), or use the free [`Key Codes` application](https://itunes.apple.com/us/app/key-codes/id414568915?mt=12).
 
 Start the Screen Saver
 ----------------------
