@@ -55,7 +55,7 @@ osascript -l JavaScript -e 'Application("iTunes").currentTrack.name()'
 The result of the last statement will be printed out, similar to when you call `eval()`.
 
 ## Invoking JXA from NodeJS
-The [JXA Userland](https://github.com/JXA-userland/JXA) packages allow you to run JXA from NodeJS. Under-the-hood it does the same thing as the shell version; it just pipes the entire script in. (In other words, don't expect closure variables to work. They are not.)
+The [JXA Userland](https://github.com/JXA-userland/JXA) packages allow you to run JXA from NodeJS. Under-the-hood it does the same thing as the shell version; it just pipes the entire script in. (In other words, don't expect closure variables to work. They will not.)
 
 ## Running the debugger
 You can use the `debugger` statement to start a Safari inspector for your script instance. To set this up, first open Safari and mouse over the "Develop" menu. Navigate to the one with your computer name, and enable "Automatically show Web Inspector for JSContexts".
