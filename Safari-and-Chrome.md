@@ -52,7 +52,7 @@ function getTab(url, window) {
 	for (var index in window.tabs) {
 		var tab = window.tabs[index];
 		var tabURL = tab.url();
-		if (tabURL.startsWith(url)) {
+		if (tabURL && tabURL.startsWith(url)) {
 			result = tab;
 			break;
 		}
