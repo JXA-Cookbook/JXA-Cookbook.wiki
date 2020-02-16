@@ -81,6 +81,42 @@ var tab = getTab("https://www.apple.com/");
 safari.windows[0].currentTab = tab;
 ```
 
+Safari: Clicking menu items and changing the user agent
+--------------------------------------
+
+```javascript
+let app = Application.currentApplication();
+app.includeStandardAdditions = true;
+let se = Application('System Events');
+
+function clickMenuItem(processName, menuName, menuItemNames, interval) {
+	interval = interval || 0.5;
+	
+	let process = se.processes.byName(processName);
+	
+	let menu = process.menuBars[0].menuBarItems.byName(menuName);
+	menu.click();
+	delay(interval);
+
+	let previous = menu;
+	for (let menuItemName of menuItemNames) {
+		let menuItem = previous.menus[0].menuItems.byName(menuItemName);
+		menuItem.click();
+		delay(interval);
+		previous = menuItem;
+	}
+	
+	return previous;
+}
+
+let safari = Application('Safari');
+
+safari.activate();
+delay(1.0);
+
+clickMenuItem('Safari', 'Develop', ['User Agent', 'Safari — iOS 12.1.3 — iPad']);
+```
+
 <div align=right><kbd><strong>
     <a href="System-Events">← previous</a>
     · · · · · · · · · · · · · ·
