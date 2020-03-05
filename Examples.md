@@ -8,6 +8,7 @@ This page contains links to various JavaScript for Automation examples, so you c
 
 Desktop background, dark mode, and screen inversion toggling 
 -----------------------------------------------------------------
+* [__Toggle Appearance, Background between "Light" ⇄ "Dark" in macOS Mojave, Catalina__](https://github.com/Automation-USA/AppearanceToggleJXA/blob/master/AppearanceToggleJXA.scpt)
 
 * [__Toggle between day ⇄ night settings__](https://gist.github.com/RobTrew/dcaa2161bfcce5653992)
 
