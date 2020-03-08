@@ -17,7 +17,7 @@
   1. [Choose Folder](#choose-folder)
   1. [Get a List of Folder Contents](#get-a-list-of-folder-contents)
   1. [Getting Path Info From a Finder Item Object](#getting-path-info-from-a-finder-item-object)
-
+  1. [Copy a File to Pasteboard](#copy-a-file-to-pasteboard)
 
 ***
 
@@ -196,6 +196,22 @@ function getPathInfo(pFinderItem) {    // @Path @Finder @File @Folder
 } //~~~~~~~~~~~~~~~ END OF function getPathInfo ~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+```
+
+***
+### Copy a File to Pasteboard
+
+You can copy anything to clipboard including binary data, but if you want this content to be pasted in somewhere like Finder as a file, then you must copy the *path*, not the contents. See below:
+
+```javascript
+ObjC.import('AppKit');
+
+/** @param {string} path */
+function copyPathToClipboard(path) {
+  const pasteboard = $.NSPasteboard.generalPasteboard
+  pasteboard.clearContents
+  return pasteboard.setPropertyListForType($([path]), $.NSFilenamesPboardType))
+}
 ```
 
 <div align=right><kbd><strong>
