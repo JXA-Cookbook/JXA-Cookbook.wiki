@@ -178,7 +178,7 @@ function getPathInfo(pFinderItem) {    // @Path @Finder @File @Folder
 
   var itemClass  = pFinderItem.class();  // returns "folder" if item is a folder.
   var itemURL = pFinderItem.url();
-  var fullPath  = decodeURI(itemURL).slice(7);
+  var fullPath  = decodeURIComponent(itemURL).slice(7);
   
   //--- Remove Trailing "/", if any, to handle folder item ---
   var pathElem  = fullPath.replace(/\/$/,"").split('/')
