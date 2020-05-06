@@ -22,6 +22,22 @@ const currentTab = chrome.windows[0].activeTab()
 currentTab.execute({javascript: 'alert("Hello")'})
 ```
 
+#### Clear Chrome's DNS cache
+
+```javascript
+ObjC.import('stdlib')
+const t = Application('Google Chrome')
+  .windows[0]
+  .activeTab()
+t.url = 'chrome://net-internals/#dns'
+delay(0.5)
+t.execute({
+  javascript: 'document.querySelector("#dns-view-clear-cache").click()'
+})
+delay(0.5)
+$.exit(0)
+```
+
 Safari: Creating a new tab in the front window
 --------------------------------------
 
