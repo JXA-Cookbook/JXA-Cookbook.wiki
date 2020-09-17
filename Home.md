@@ -84,7 +84,7 @@ Related Resources
 
 * [Getting Started with JavaScript for Automation on Yosemite ](http://www.macstories.net/tutorials/getting-started-with-javascript-for-automation-on-yosemite/) by [Alex Guyot](http://www.macstories.net/author/alexguyot/) &mdash; basic guide to automating OS X in two ways: calling methods from AppleScript dictionary, UI automations.
 * [Building OS X Apps with JavaScript](http://tylergaw.com/articles/building-osx-apps-with-js) by [Tyler Gaw](http://tylergaw.com/) &mdash; this tutorial guides you to create a Mac OS X application using the Objective-C bridge.
-* [JXA Resources](https://apple-dev.groups.io/g/jxa/wiki/JXA-Resources) by [JMichaelTX](https://gist.github.com/JMichaelTX) &mdash; A fairly comprehensive list of JXA resources. 
+* [JXA Resources](https://gist.github.com/JMichaelTX/d29adaa18088572ce6d4) by [JMichaelTX](https://gist.github.com/JMichaelTX) &mdash; A fairly comprehensive list of JXA resources. 
 
 <div align=right><kbd><strong>
     · · · · · · · · · · · · · · ·
