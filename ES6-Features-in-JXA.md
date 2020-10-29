@@ -73,7 +73,7 @@ console.log(`Hi, ${name}!`)
 Arrow functions
 ---------------
 
-Arrow function do work but there's a catch.
+Arrow functions works fine in most cases:
 
 ```javascript
 const a = () => 1
@@ -82,23 +82,11 @@ a()
 #    => 1
 ```
 
-If creating a shebang file, this will work
+Also works in shebang files:
 
 ```javascript
 #!/usr/bin/env osascript -l JavaScript
 
-// Works
-function run(argv) {
-  console.log(JSON.stringify(argv));
-}
-```
-
-But this will not
-
-```javascript
-#!/usr/bin/env osascript -l JavaScript
-
-// Will not run
 const run = argv => {
   console.log(JSON.stringify(argv));
 };
