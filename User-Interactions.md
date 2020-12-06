@@ -68,6 +68,15 @@ function prompt(text, defaultAnswer) {
 }
 ```
 
+__Cancelling__
+
+If a user clicks the dialog **Cancel** button, JXA throws an `Error()` with a custom `errorNumber` property of `-128`. The runtime has special handling for this error; unless caught, an error with code -128 will silently abort the script/workflow (no error dialog shown). This is useful in an Automator workflow where **Run Javascript** is followed by subsequent actions. The following can be used to emulate the dialog's User Canceled action:
+
+```
+var e = new Error("User canceled.") // message can be changed to anything
+e.errorNumber = -128 // required - macOS error code for "User cancelled."
+throw e
+```
 
 confirm
 -------
