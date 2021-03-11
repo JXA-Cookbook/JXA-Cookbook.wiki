@@ -58,9 +58,10 @@ Here we will cover the most important fundamentals you will need to get started 
 The `$` object is the main access point for all Objective C function calls. For example:
 
 ```js
-str = $.NSString.alloc.initWithUTF8String('foo')
-str.writeToFileAtomically('/tmp/foo', true)
+nsStr = $.NSString.alloc.initWithUTF8String('foo')
+nsStr.writeToFileAtomicallyEncodingError('/tmp/foo', true, $.NSUTF8StringEncoding, $())
 ```
+writing to a file with encoding `utf-8`
 
 ### The `ObjC` Object
 
