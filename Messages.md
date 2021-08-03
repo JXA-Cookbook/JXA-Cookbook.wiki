@@ -1,5 +1,5 @@
 <div align=right><kbd><strong>
-    <a href="iTunes">← previous</a>
+    <a href="Keynote">← previous</a>
     · · · · · · · · · · · · · ·
     <a href="System-Events">next →</a>
 </strong></kbd></div>
