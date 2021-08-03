@@ -1,7 +1,7 @@
 <div align=right><kbd><strong>
     <a href="Importing-Scripts">← previous</a>
     · · · · · · · · · · · · · ·
-    <a href="Messages">next →</a>
+    <a href="Keynote">next →</a>
 </strong></kbd></div>
 
 Play, Pause and Stop
