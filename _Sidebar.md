@@ -11,6 +11,7 @@ __[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
  * [[Shell and CLI Interactions|Shell-and-CLI-Interactions]]
  * [[Importing Scripts|Importing-Scripts]]
  * [[iTunes|iTunes]]
+ * [[Keynote|Keynote]]
  * [[Messages|Messages]]
  * [[System Events|System-Events]]
  * [[Safari & Chrome|Safari-and-Chrome]]
