@@ -93,17 +93,11 @@ Note that in the conversion to JavaScript, in order to get `autohideMenuBar` pro
 
 ```javascript
 var se = new Application("System Events");
-
 var menuHidden = se.dockPreferences.autohideMenuBar();
-
 if (menuHidden == false) {
-
-	se.dockPreferences.autohideMenuBar = true;
-	
+	se.dockPreferences.autohideMenuBar = true;	
 } else {
-
-	seApp.dockPreferences.autohideMenuBar = false;
-		
+	seApp.dockPreferences.autohideMenuBar = false;		
 }
 ```
 
