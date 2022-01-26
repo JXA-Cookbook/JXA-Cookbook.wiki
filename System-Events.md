@@ -90,7 +90,7 @@ end tell```
 Note that in the conversion to JavaScript, in order to get `autohideMenuBar` property into a value, we call it as a method `autohideMenuBar()`:
 
 ```javascript
-	var se = new Application("System Events");
+var se = new Application("System Events");
 
 	var menuHidden = se.dockPreferences.autohideMenuBar();
 
@@ -102,9 +102,7 @@ Note that in the conversion to JavaScript, in order to get `autohideMenuBar` pro
 
 		seApp.dockPreferences.autohideMenuBar = false;
 		
-	}
-
-```
+	}```
 
 Network: Connecting to a VPN or Other Network Service
 -----------------------------------------------------
