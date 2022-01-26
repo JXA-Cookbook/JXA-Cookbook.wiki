@@ -65,6 +65,7 @@ Table of Contents
   * [[System Events]] <span data-toc-begin="System-Events"></span>
     * [[Sending Keystrokes|System-Events#sending-keystrokes]]
     * [[Start the Screen Saver|System-Events#start-the-screen-saver]]
+    * [[Toggle Menu Bar Visibility|System-Events#start-the-screen-saver]]
     * [[Network: Connecting to a VPN or Other Network Service|System-Events#network-connecting-to-a-vpn-or-other-network-service]]
     * [[Menu items|System-Events#menu-items]]
     * [[Clicking menu items|System-Events#clicking-menu-items]]<span data-toc-end></span>
