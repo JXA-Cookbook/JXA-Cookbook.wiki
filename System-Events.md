@@ -94,17 +94,17 @@ Note that in the conversion to JavaScript, in order to get `autohideMenuBar` pro
 ```javascript
 var se = new Application("System Events");
 
-	var menuHidden = se.dockPreferences.autohideMenuBar();
+var menuHidden = se.dockPreferences.autohideMenuBar();
 
-	if (menuHidden == false) {
+if (menuHidden == false) {
 
-		se.dockPreferences.autohideMenuBar = true;
+	se.dockPreferences.autohideMenuBar = true;
 	
-	} else {
+} else {
 
-		seApp.dockPreferences.autohideMenuBar = false;
+	seApp.dockPreferences.autohideMenuBar = false;
 		
-	}
+}
 ```
 
 Network: Connecting to a VPN or Other Network Service
