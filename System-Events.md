@@ -69,41 +69,6 @@ The verb here is _start_, and _current screen saver_ is the noun. So converting 
 se.start(se.currentScreenSaver)
 ```
 
-Toggle Menu Bar Visibility
--------------------------
-
-Toggle Show/Hide the menu bar.
-
-__AppleScript Equivalent:__ 
-
-```tell application "System Events"
-	tell dock preferences
-		set menuBarStatus to autohide menu bar
-		if (menuBarStatus is false) then
-			set autohide menu bar to true
-		else
-			set autohide menu bar to false
-		end if
-	end tell
-end tell```
-
-Note that in the conversion to JavaScript, in order to get `autohideMenuBar` property into a value, we call it as a method `autohideMenuBar()`:
-
-```javascript
-var se = new Application("System Events");
-
-	var menuHidden = se.dockPreferences.autohideMenuBar();
-
-	if (menuHidden == false) {
-
-		se.dockPreferences.autohideMenuBar = true;
-	
-	} else {
-
-		seApp.dockPreferences.autohideMenuBar = false;
-		
-	}```
-
 Network: Connecting to a VPN or Other Network Service
 -----------------------------------------------------
 
