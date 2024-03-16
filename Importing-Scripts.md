@@ -130,6 +130,38 @@ var require = function (path) {
 };
 ```
 
+JXA Pre-Processor
+-----------------
+
+[JavaScript for Automation Pre-Processor](https://github.com/optimistiCli/jxapp) `jxapp` is a small command-line utility written in Swift that extends JXA by enabling source files inclusion and conditional processing of code. The syntax is hopefully self-explanatory, here's what a jxapp-enabled script might look like: 
+```javascript
+#!/usr/local/bin/jxapp
+
+//include-once 'argv.js'
+//include-once 'print_and_log.js'
+//include-once 'url.js'
+
+//if-set DEBUG
+    //include-once debugLog.js
+//fi
+
+function run() {
+    try {
+        let selfUrl = URL.fileUrlWithPath(argv[0])
+        print(selfUrl.lastPathComponent)
+    } catch (error) {
+        //if-unset DEBUG
+            log(`Error: ${error}`)
+        // else
+            debugLog.write(`Error: ${error}`)
+        //fi
+        $.exit(1)
+    }
+    $.exit(0)
+}
+```
+A more detailed description is available on [github](https://github.com/optimistiCli/jxapp).
+
 <div align=right><kbd><strong>
     <a href="Shell-and-CLI-Interactions">← previous</a>
     · · · · · · · · · · · · · ·
